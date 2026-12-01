@@ -40,3 +40,23 @@ Rules: only public league data; never anything from gm-briefing.md, deadline-pla
 Publish (Claude artifact): `python3 -I refresh_data.py <dir>`, copy index.html into `<dir>`, read https://claude.ai/artifact/DFnUrYNLNm5jns2zTjrJMj, then publish index.html to that url with root `<dir>` and files = every data/*.json (league.json, issues.json, week-1..14.json). Don't pass capabilities.
 
 Publish (own domain, once the GitHub repo exists): copy issues/week-N.json into the repo's issues/ folder and push to main. The repo's GitHub Action refreshes data, rebuilds index.html and the host redeploys. If page design changes, copy index.html here to page.html in the repo too.
+
+
+## Season story (`saga`), every issue
+
+The long-form, season-long narrative that sits right after the storyline. It retells the whole season so far as a story, updated every week, so a reader who missed weeks catches up. The page adds a "standings after every week" grid automatically.
+
+```json
+"saga": {
+  "label": "The season so far",
+  "title": "Sharp season-arc headline",
+  "dek": "One sentence framing the chapters.",
+  "chapters": [
+    {"label": "Prologue · The first two years", "title": "...", "body": ["paragraph", "paragraph"]},
+    {"label": "Chapter I · Weeks 1 to 4", "title": "...", "stat": {"value": "147.7", "label": "what the number means"}, "body": ["paragraph", "paragraph"]}
+  ],
+  "next": "One paragraph on what the remaining schedule decides."
+}
+```
+
+Write 4 to 6 chapters of 2 paragraphs each: a prologue from league history, then stretches of weeks, with the newest week as the last chapter. Carry the same characters through the chapters (the leader, the chaser, the fallen contender, the climber, the defending champion). Every number comes from the data, and every team is covered neutrally. Re-tell earlier chapters each week, tightening them as the season grows, so the story stays about 900 to 1,200 words.
