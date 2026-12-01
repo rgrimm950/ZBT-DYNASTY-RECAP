@@ -1,0 +1,386 @@
+{
+ "week": 12,
+ "season": "2026",
+ "status": "final",
+ "edition": "Final",
+ "headline": "Monday Night Flips Three, Then the Floodgates Open",
+ "dek": "Every team that led entering Monday night lost, 14 trades landed before the deadline closed, and an 11-1 Kwoda added Dak Prescott.",
+ "storyline": {
+  "title": "The best team in the league just found its quarterback",
+  "figures": [
+   {
+    "value": "157.4",
+    "label": "Kwoda points per game, 43.7 above the league average"
+   },
+   {
+    "value": "18",
+    "label": "Trades in Week 12, 14 of them in the deadline's final five hours"
+   },
+   {
+    "value": "3 of 3",
+    "label": "Teams leading entering Monday night that lost"
+   }
+  ],
+  "body": [
+   "Kwoda is 11-1, averages 157.4 points and has an all-play record of 118-14. On the final night of the deadline, they fixed the one position holding them back. Kwoda's starting quarterbacks have averaged 14.1 points this season, and Matthew Stafford scored 4.6 on Sunday. Dak Prescott, acquired from Nick Kerr for Jaylen Warren, has averaged 22.5 and 32.6 over his last three games. One more win clinches the top seed.",
+   "Behind Kwoda, Monday night rewrote the standings. Pickles, Cmarsh02 and The Ho Slapper all led entering Monday night, and all three lost. Chuba Hubbard's 44.0 turned a 15.28-point Kayekid deficit into a 28.72-point win. Emeka Egbuka and Tetairoa McMillan combined for 34.1 to erase JmJms' 0.34-point gap. Bucky Irving and Jalen Coker added 57.9 for The House Marv Built. The result: Kayekid is tied with Pickles at 9-3, and three teams are 6-6 for the last two playoff spots.",
+   "Then the deadline let go. Fourteen trades went through between 7 PM Monday and just after midnight, for 18 on the week. JmJms was in eight of them and Pickles in six. Rhamondre Stevenson scored 42.0 for Grimm Reapers on Sunday and was with PUP/ IR by Tuesday. Cmarsh02, second in the league in points with the most points scored against it, made no trades at all, and plays PUP/ IR head-to-head this week."
+  ]
+ },
+ "lede": "",
+ "games": [
+  {
+   "teams": [
+    6,
+    11
+   ],
+   "title": "A 0.34-point deficit becomes a 33.76-point win",
+   "body": "JmJms entered Monday night down 0.34 and finished with 168.02, the week's top score and their best of the season. Egbuka (20.4) and McMillan (13.7) did the Monday work. DeVonta Smith (43.0) and Carnell Tate (22.1) had already done the heavy lifting. Cmarsh02 got a season-high 33.3 from Javonte Williams and 32.9 from Jonathan Taylor, left Blake Corum's 28.5 on the bench, and dropped to 6-6 with a second straight loss."
+  },
+  {
+   "teams": [
+    10,
+    5
+   ],
+   "title": "Hubbard's 44 ends Pickles' streak",
+   "body": "Chuba Hubbard scored 44.0 on Monday night, nearly ten points above his previous season high of 34.2. Along with D'Andre Swift (29.2) and C.J. Stroud (24.54), that carried Kayekid to 145.74. Pickles' seven-game winning streak ended despite 26.3 from Bijan Robinson, because Saquon Barkley (0.7) and Ja'Marr Chase (2.5) combined for 3.2. Kayekid has averaged 144.6 over the last three weeks."
+  },
+  {
+   "teams": [
+    4,
+    1
+   ],
+   "title": "Marv's best night, at Ho Slapper's expense",
+   "body": "The House Marv Built trailed by 20.88 entering Monday and won by 37.02. Bucky Irving (29.7) and Jalen Coker (28.2) led a 138.82 total, 28.94 above Marv's previous season high. Deadline pickup Emmett Johnson added 19.6 in his debut. The Ho Slapper had no starter above 18.7, started Jayden Daniels (8.1) over a benched Anthony Richardson Sr. (18.42), and has now lost two straight."
+  },
+  {
+   "teams": [
+    9,
+    3
+   ],
+   "title": "Gibbs posts a season high",
+   "body": "Jahmyr Gibbs scored 48.2, his best game of the year and his third over 40. Amon-Ra St. Brown (21.6) and CeeDee Lamb (20.4) pushed Kwoda to 152.4 despite 4.6 from Stafford. Lisan Al-Caleb started Jack Bech (1.3) over Jaxon Smith-Njigba (26.8 on the bench) and lost a third straight. Lisan has averaged 70.9 over those three weeks, after averaging 129.2 through Week 8."
+  },
+  {
+   "teams": [
+    7,
+    2
+   ],
+   "title": "Stevenson's 42, then his exit",
+   "body": "Rhamondre Stevenson scored 42.0, nearly double his previous season high of 22.5, and was traded twice before the deadline closed. Zay Flowers added 22.0, and Grimm Reapers' 124.04 was their second-best total of the season despite a zero from Xavier Worthy. Skatteboo's Army scored 79.42 and left Joe Milton's 31.74 on the bench."
+  },
+  {
+   "teams": [
+    8,
+    12
+   ],
+   "title": "Fields breaks out, Kerr bottoms out",
+   "body": "Rookie Malachi Fields scored 24.0, nearly doubling his previous season high of 13.2. PUP/ IR won by 37.18 even with Jonathon Brooks starting from IR for zero. Nick Kerr's 56.94 was the week's lowest score. Dak Prescott scored 26.54 on Kerr's bench while Josh Allen started and scored 5.54, and Prescott was traded to Kwoda hours later."
+  }
+ ],
+ "power_poll": [
+  {
+   "team": 9,
+   "note": "11-1, 157.4 per game, a 118-14 all-play record, and now Dak Prescott at quarterback."
+  },
+  {
+   "team": 10,
+   "note": "144.6 per game over three weeks and a 28.72-point win over Pickles to pull level at 9-3."
+  },
+  {
+   "team": 5,
+   "note": "A seven-game streak ended, then six trades reshaped the roster. 132.6 per game this season."
+  },
+  {
+   "team": 11,
+   "note": "Second in points scored (1,605.5) and first in points allowed (1,513.0). Somehow 6-6."
+  },
+  {
+   "team": 6,
+   "note": "168.02 was the week's best score. At 5-7 they're one game out, after eight trades in a week."
+  },
+  {
+   "team": 1,
+   "note": "128.5 per game over three weeks, but two straight losses dropped them into a three-way tie at 6-6."
+  },
+  {
+   "team": 8,
+   "note": "Two straight wins to reach 6-6, and the deadline's most aggressive push: Stevenson, Diggs and Douglas."
+  },
+  {
+   "team": 3,
+   "note": "Averaging 70.9 over three straight losses. Still 7-5, and a win this week clinches a spot."
+  },
+  {
+   "team": 7,
+   "note": "124.04 was their second-best total of the year. Four trades in a week, at 4-8."
+  },
+  {
+   "team": 4,
+   "note": "A season-high 138.82, 28.94 above their previous best. 3-9 and eliminated."
+  },
+  {
+   "team": 12,
+   "note": "The week's low at 56.94, with 26.54 left on the bench. Moved Dak Prescott at the deadline."
+  },
+  {
+   "team": 2,
+   "note": "83.5 per game and 2-10. Collected picks from three trades at the deadline."
+  }
+ ],
+ "trades_title": "Eighteen trades, fourteen in one night",
+ "trades": "Week 12 had 18 trades, and 14 of them went through between 7 PM Monday and 12:08 AM Tuesday. JmJms was a party to eight and Pickles to six. The most important deal was the simplest: Kwoda sent Jaylen Warren (14.6 per game) to Nick Kerr for Dak Prescott (22.5), upgrading the one weak position on the league's best roster. Three assets moved repeatedly. Rhamondre Stevenson went from Grimm Reapers to Pickles to PUP/ IR in about five hours. Jordan Love went from Skatteboo's Army to Pickles to The House Marv Built in under five. Kwoda's 2027 1st has now been owned by Grimm Reapers, JmJms, Grimm Reapers again and now Pickles in 12 days. PUP/ IR made the clearest playoff push, adding Stevenson, Stefon Diggs and DeMario Douglas. Cmarsh02, sitting on the bubble, made no trades.",
+ "trade_grades": [
+  {
+   "teams": [
+    1,
+    4
+   ],
+   "grades": {
+    "1": "B+",
+    "4": "C+"
+   },
+   "note": "Marv got the better player now: Emmett Johnson has 139.8 points this season to Seth McGowan's 48.2. The Ho Slapper got a 2028 1st from a 3-9 team."
+  },
+  {
+   "teams": [
+    6,
+    7
+   ],
+   "grades": {
+    "6": "C+",
+    "7": "B+"
+   },
+   "note": "Grimm Reapers turned a 28-year-old receiver into Xavier Worthy (23), a 1st and a 2nd. JmJms got 43.0 points from Smith and used him as the chip for the Tate deal."
+  },
+  {
+   "teams": [
+    1,
+    6
+   ],
+   "grades": {
+    "1": "B",
+    "6": "C"
+   },
+   "note": "JmJms paid a 2029 3rd for Bryce Lance (22.8 points this season) and a 4th, then flipped Lance for a 5th four days later."
+  },
+  {
+   "teams": [
+    6,
+    10
+   ],
+   "grades": {
+    "6": "C-",
+    "10": "A"
+   },
+   "note": "Kayekid added DeVonta Smith and Justice Hill, got its own 2027 1st back and picked up a 2029 1st. JmJms is betting two 1sts and a proven receiver on rookies Tate and Thomas."
+  },
+  {
+   "teams": [
+    6,
+    7
+   ],
+   "grades": {
+    "6": "B-",
+    "7": "B"
+   },
+   "note": "Jakobi Meyers (30, 106.5 points) helps JmJms' push now. J.J. McCarthy (23) is the longer play for Grimm Reapers."
+  },
+  {
+   "teams": [
+    4,
+    5
+   ],
+   "grades": {
+    "4": "B",
+    "5": "B+"
+   },
+   "note": "Pickles added Jared Goff (19.0 per game) for Darren Waller and two picks. Marv collected a 2029 2nd for a 32-year-old quarterback."
+  },
+  {
+   "teams": [
+    2,
+    3
+   ],
+   "grades": {
+    "2": "B-",
+    "3": "B-"
+   },
+   "note": "A 2028 4th for TE Jack Endries (22). A fair, low-stakes depth trade."
+  },
+  {
+   "teams": [
+    2,
+    6
+   ],
+   "grades": {
+    "2": "B+",
+    "6": "C+"
+   },
+   "note": "Skatteboo's Army turned a 31-year-old running back into a 2027 3rd and a 2028 5th. JmJms paid that for Samaje Perine's 7.2 per game."
+  },
+  {
+   "teams": [
+    9,
+    12
+   ],
+   "grades": {
+    "9": "A",
+    "12": "C+"
+   },
+   "note": "Kwoda swapped Warren (14.6 per game) for Prescott (22.5, and 32.6 over three weeks). The best team in the league got better."
+  },
+  {
+   "teams": [
+    3,
+    6
+   ],
+   "grades": {
+    "3": "B+",
+    "6": "C"
+   },
+   "note": "Lisan Al-Caleb moved Rico Dowdle (8.0 per game) and a 2027 3rd for a 2028 2nd."
+  },
+  {
+   "teams": [
+    2,
+    5
+   ],
+   "grades": {
+    "2": "A-",
+    "5": "B-"
+   },
+   "note": "Skatteboo's Army got Tre Tucker, a 2027 3rd and a 2028 2nd for Jordan Love. Pickles flipped Love about four hours later."
+  },
+  {
+   "teams": [
+    5,
+    7
+   ],
+   "grades": {
+    "5": "A",
+    "7": "D+"
+   },
+   "note": "Grimm Reapers paid Stevenson (157.2 points this season) and a 2027 1st for Saquon Barkley (72.9 points this season). Pickles then flipped Stevenson within hours."
+  },
+  {
+   "teams": [
+    1,
+    7
+   ],
+   "grades": {
+    "1": "B",
+    "7": "C+"
+   },
+   "note": "The Ho Slapper got its 2029 3rd back for Will Shipley (18.2 points) and a 5th."
+  },
+  {
+   "teams": [
+    6,
+    8
+   ],
+   "grades": {
+    "6": "C+",
+    "8": "B-"
+   },
+   "note": "PUP/ IR added Bryce Lance for a 2027 5th."
+  },
+  {
+   "teams": [
+    4,
+    5
+   ],
+   "grades": {
+    "4": "B",
+    "5": "A-"
+   },
+   "note": "Marv paid three picks for Love (28, 19.4 per game), ending the night with a younger quarterback than Goff. Pickles ended up with two 2nds and a 3rd for Tucker, a 3rd and a 2nd."
+  },
+  {
+   "teams": [
+    5,
+    8
+   ],
+   "grades": {
+    "5": "B",
+    "8": "A-"
+   },
+   "note": "PUP/ IR added Stevenson (157.2 points) and Diggs (132.7) for Jaylen Waddle (101.4) and Pat Freiermuth (100.6). That's the clearest win-now move of the deadline."
+  },
+  {
+   "teams": [
+    5,
+    8
+   ],
+   "grades": {
+    "5": "C",
+    "8": "B+"
+   },
+   "note": "Pickles paid $80 of FAAB for a 2029 5th."
+  },
+  {
+   "teams": [
+    6,
+    8
+   ],
+   "grades": {
+    "6": "C",
+    "8": "A-"
+   },
+   "note": "PUP/ IR got DeMario Douglas and a 2027 2nd for three veterans. Luke Musgrave hasn't scored a point this season."
+  }
+ ],
+ "overreaction": {
+  "take": "Kwoda adding Dak Prescott just ended the title race.",
+  "verdict": "Mostly an overreaction",
+  "body": "Kwoda was already the clear favorite at 157.4 per game, and Prescott (22.5 per game) replaces a quarterback slot that has averaged 14.1. That makes a great team better. But the playoffs are single elimination, and Kwoda was not the top scorer in Week 12: JmJms put up 168.02 to Kwoda's 152.4. Pickles' 173.84 in Week 3 is more than Kwoda scored in 9 of its 12 games. Kwoda is a heavier favorite than it was, but nobody has won anything yet."
+ },
+ "wire": "No waiver claims and no FAAB spent. The 21 free-agent moves were mostly roster cleanup after the trades, along with quarterback depth: Mason Rudolph (Kayekid), Will Howard (Lisan Al-Caleb) and DJ Uiagalelei (PUP/ IR, dropped again Monday night).",
+ "race": "Kwoda, Pickles and Kayekid have clinched playoff spots, and one more Kwoda win locks the top seed. Lisan Al-Caleb clinches with a win over The House Marv Built. Seeds 5 and 6 are a three-way race: Cmarsh02, The Ho Slapper and PUP/ IR are all 6-6, and any of them that wins out is in. Cmarsh02 and PUP/ IR meet this week, so at most one of them can. JmJms (5-7) is one game back. Grimm Reapers and Nick Kerr need two wins and plenty of help. The House Marv Built and Skatteboo's Army are eliminated.",
+ "lookahead": [
+  {
+   "teams": [
+    8,
+    11
+   ],
+   "note": "6-6 vs. 6-6 for a playoff spot. PUP/ IR added Stevenson and Diggs at the deadline. Cmarsh02 stood pat."
+  },
+  {
+   "teams": [
+    1,
+    5
+   ],
+   "note": "The Ho Slapper needs a win to stay in the top six. Pickles needs one to keep pace with Kayekid for the second bye."
+  },
+  {
+   "teams": [
+    6,
+    10
+   ],
+   "note": "JmJms faces DeVonta Smith one week after trading him, and can't afford a loss."
+  },
+  {
+   "teams": [
+    3,
+    4
+   ],
+   "note": "A win clinches a playoff spot for Lisan Al-Caleb, who faces a Marv team coming off its best score of the season."
+  },
+  {
+   "teams": [
+    7,
+    9
+   ],
+   "note": "A Kwoda win locks the No. 1 seed. It's their first week with Prescott on the roster."
+  },
+  {
+   "teams": [
+    2,
+    12
+   ],
+   "note": "Nick Kerr has to win out to keep slim playoff hopes alive. Skatteboo's Army is playing for pride."
+  }
+ ],
+ "closer": "Rosters are set for the stretch run. Two weeks to settle seeds 5 and 6.",
+ "text": "🏈 ZBT WEEK 12 RECAP (FINAL) 🏈\nThree teams led going into Monday night and all three lost. Then 14 trades went through before the deadline closed. Kwoda is 11-1 and just added Dak.\n\n📊 RESULTS\n• JmJms 168.02 def. Cmarsh 134.26. Down 0.34 going into MNF, then Egbuka (20.4) + McMillan (13.7) blew it open. Week-high score\n• Kayekid 145.74 def. Pickles 117.02. Chuba went for 44.0 on MNF. Pickles' 7-game streak is over\n• Marv 138.82 def. Ho Slapper 101.8. Bucky 29.7 + Coker 28.2 = Marv's best score of the season by 29\n• Kwoda 152.4 def. Lisan 94.1. Gibbs 48.2. Lisan has now lost 3 straight\n• Grimm 124.04 def. Skatteboo 79.42. Rhamondre 42.0, then got traded twice before the deadline closed\n• PUP/IR 94.12 def. Nick Kerr 56.94. Malachi Fields 24.0\n\n🔥 TOP 3: Gibbs 48.2 | Chuba 44.0 | DeVonta 43.0\n🥶 LOW: Nick Kerr 56.94\n\n💼 DEADLINE: 18 TRADES THIS WEEK\n• Kwoda got Dak Prescott for Jaylen Warren. The best team got its QB\n• JmJms was in 8 deals, Pickles in 6, Cmarsh in 0\n• Rhamondre went Grimm ➡️ Pickles ➡️ PUP/IR in about 5 hours\n• Kwoda's 2027 1st has now changed hands 3 times in 12 days. It's with Pickles now\n• Jordan Love went Skatteboo ➡️ Pickles ➡️ Marv in under 5 hours\n• PUP/IR loaded up for the push: Stevenson, Diggs, DeMario Douglas\n\n🏆 STANDINGS\n1. Kwoda 11-1 ✅\n2. Pickles 9-3 ✅\n3. Kayekid 9-3 ✅\n4. Lisan 7-5\n5. Cmarsh 6-6\n6. Ho Slapper 6-6\n---------\n7. PUP/IR 6-6\n8. JmJms 5-7\n9. Grimm 4-8\n10. Nick Kerr 4-8\n11. Marv 3-9 ❌\n12. Skatteboo 2-10 ❌\n\n👀 STORYLINES\n• Kwoda: 157.4 points per game, 43.7 above the league average\n• Cmarsh is 2nd in points scored, has had the most scored against them, and sits at 6-6\n• 3 teams at 6-6 for the last 2 playoff spots, with 2 weeks left\n\n📅 WEEK 13\nPUP/IR vs Cmarsh (6-6 vs 6-6)\nHo Slapper vs Pickles\nJmJms vs Kayekid\nLisan vs Marv (a Lisan win clinches)\nGrimm vs Kwoda (a Kwoda win locks the 1 seed)\nSkatteboo vs Kerr\n\nTwo weeks left. Set your lineups. 🫡"
+}

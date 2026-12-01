@@ -1,0 +1,788 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="The weekly recap of the ZBT dynasty league: the big storyline, every game, trade grades, the power poll and title odds.">
+<meta property="og:title" content="ZBT DYNASTY Y3 RECAP">
+<meta property="og:description" content="The weekly recap of the ZBT dynasty league: the big storyline, every game, trade grades, the power poll and title odds.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0f1522">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="og-image.png">
+<style>:root{color-scheme:dark;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0;font:14px system-ui,sans-serif}img{max-width:100%}[hidden]{display:none!important}</style>
+</head><body>
+<title>ZBT DYNASTY Y3 RECAP</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=Roboto+Mono:wght@500;700&display=swap">
+<style>
+/* Layout: an app-style league hub. Sticky top bar with week picker and tabs; each tab is a view (matchups, standings, moves, recap). Deliberately one dark navy look. */
+:root {
+  color-scheme: dark;
+  --bg: #0f1522;
+  --bg2: #141b2b;
+  --card: #1b2335;
+  --card2: #222b40;
+  --line: #2c3650;
+  --ink: #f3f6fb;
+  --muted: #8b95ab;
+  --dim: #5f6a82;
+  --mint: #00d1b5;
+  --mint-ink: #04201c;
+  --mint-soft: rgba(0, 209, 181, .14);
+  --loss: #ff4f7b;
+  --gold: #ffc94a;
+  --qb: #ff5c8a; --rb: #00d1b5; --wr: #5aa9ff; --te: #ffad5a; --flex: #b58cff; --oth: #8b95ab;
+  --display: "Poppins", "Avenir Next", "Segoe UI", system-ui, sans-serif;
+  --body: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --mono: "Roboto Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  --r: 14px;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html, body { background: var(--bg); color: var(--ink); }
+body { font-family: var(--body); font-size: 15px; line-height: 1.45; -webkit-font-smoothing: antialiased; }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 30; background: var(--bg2); }
+.gut { max-width: 1180px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+button, select { font: inherit; color: inherit; }
+:focus-visible { outline: 2px solid var(--mint); outline-offset: 2px; }
+
+/* top bar */
+.top { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 20; background: color-mix(in srgb, var(--bg2) 92%, transparent); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
+.top-row { display: flex; align-items: center; gap: 14px; padding-block: 12px; flex-wrap: wrap; }
+.logo { width: 46px; height: 52px; flex: none; filter: drop-shadow(0 6px 14px rgba(0, 209, 181, .28)); }
+.brand h1 { font-family: var(--display); font-weight: 800; letter-spacing: .04em; }
+.av { overflow: hidden; }
+.av img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.grade { margin-left: auto; font-family: var(--display); font-weight: 800; font-size: 15px; min-width: 38px; text-align: center; padding: 2px 8px; border-radius: 8px; }
+.grade.gA { background: var(--mint); color: var(--mint-ink); }
+.grade.gB { background: rgba(90, 169, 255, .2); color: var(--wr); }
+.grade.gC { background: rgba(255, 201, 74, .16); color: var(--gold); }
+.grade.gD, .grade.gF { background: rgba(255, 79, 123, .16); color: var(--loss); }
+.verdict { font-size: 14px; color: var(--muted); line-height: 1.55; border-top: 1px solid var(--line); padding-top: 10px; }
+.verdict b { color: var(--ink); }
+.poll { display: grid; gap: 8px; }
+.pp { display: grid; grid-template-columns: 34px auto minmax(0, 1fr) auto; gap: 12px; align-items: center; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 10px 14px; }
+.pp .rk { font-family: var(--display); font-weight: 800; font-size: 22px; text-align: center; line-height: 1; }
+.pp .rk small { display: block; font-family: var(--body); font-size: 10.5px; font-weight: 700; margin-top: 3px; }
+.pp .nm { font-weight: 700; line-height: 1.2; }
+.pp .why { color: var(--muted); font-size: 13.5px; line-height: 1.45; }
+.pp .rec2 { font-family: var(--mono); font-size: 13px; color: var(--muted); text-align: right; white-space: nowrap; }
+@media (max-width: 560px) { .pp { grid-template-columns: 30px auto minmax(0, 1fr); } .pp .rec2 { grid-column: 3; text-align: left; } }
+.up { color: var(--mint); } .down { color: var(--loss); } .same { color: var(--dim); }
+.hot { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 20px; display: grid; gap: 12px; }
+.hot blockquote { margin: 0; font-family: var(--display); font-weight: 700; font-size: clamp(20px, 3vw, 26px); line-height: 1.2; }
+.hot blockquote::before { content: "\201C"; color: var(--gold); margin-right: 2px; }
+.hot blockquote::after { content: "\201D"; color: var(--gold); margin-left: 2px; }
+.vpill { justify-self: start; font-size: 12px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; padding: 5px 10px; border-radius: 8px; background: rgba(255, 79, 123, .16); color: var(--loss); }
+.vpill.ok { background: var(--mint-soft); color: var(--mint); }
+.vpill.mid { background: rgba(255, 201, 74, .16); color: var(--gold); }
+.hot p { margin: 0; font-size: 15.5px; line-height: 1.65; max-width: 66ch; }
+.odds { display: grid; gap: 6px; }
+.orow { display: grid; grid-template-columns: minmax(0, 190px) minmax(0, 1fr) 56px 56px 60px; gap: 10px; align-items: center; font-size: 13.5px; }
+.orow.h { font-size: 10.5px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.orow .tm { display: flex; align-items: center; gap: 8px; min-width: 0; }
+.orow .tm span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.orow .bar { height: 14px; border-radius: 4px; background: var(--card2); overflow: hidden; }
+.orow .bar i { display: block; height: 100%; background: linear-gradient(90deg, #0a8f9e, var(--mint)); border-radius: 4px; }
+.orow .n { font-family: var(--mono); text-align: right; font-variant-numeric: tabular-nums; }
+.orow .n.t { color: var(--mint); font-weight: 700; }
+@media (max-width: 600px) { .orow { grid-template-columns: minmax(0, 1fr) 70px 46px 46px 52px; } .orow .tm span { font-size: 12.5px; } }
+.crest { width: 44px; height: 44px; border-radius: 12px; display: grid; place-items: center; background: linear-gradient(145deg, var(--mint), #0a8f9e); color: var(--mint-ink); font-family: var(--display); font-weight: 800; font-size: 15px; letter-spacing: .02em; box-shadow: 0 6px 18px rgba(0, 209, 181, .25); flex: none; }
+.brand { min-width: 0; }
+.brand h1 { font-family: var(--display); font-weight: 700; font-size: 19px; margin: 0; line-height: 1.15; }
+.brand .sub { color: var(--muted); font-size: 12.5px; }
+.top-right { margin-left: auto; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.pill { font-size: 12px; color: var(--muted); background: var(--card); border: 1px solid var(--line); border-radius: 999px; padding: 5px 10px; display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; }
+.dot { width: 7px; height: 7px; border-radius: 50%; background: var(--dim); }
+.dot.on { background: var(--mint); box-shadow: 0 0 0 3px var(--mint-soft); }
+.weeksel { appearance: none; background: var(--card) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M0 0l5 6 5-6z' fill='%238b95ab'/%3E%3C/svg%3E") no-repeat right 12px center; border: 1px solid var(--line); border-radius: 10px; padding: 8px 32px 8px 12px; font-weight: 600; cursor: pointer; }
+.tabs { display: flex; gap: 4px; overflow-x: auto; scrollbar-width: none; }
+.tabs::-webkit-scrollbar { display: none; }
+.tab { padding: 10px 14px 12px; color: var(--muted); font-weight: 600; text-decoration: none; border-bottom: 2px solid transparent; white-space: nowrap; font-size: 14px; }
+.tab:hover { color: var(--ink); }
+.tab[aria-current="page"] { color: var(--ink); border-bottom-color: var(--mint); }
+
+main { padding-block: 22px 56px; display: grid; gap: 22px; }
+.view { display: grid; gap: 22px; min-width: 0; }
+h2 { font-family: var(--display); font-weight: 700; font-size: 20px; margin: 0; }
+.sechead { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.sechead .meta { color: var(--muted); font-size: 13px; }
+.status-tag { font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; padding: 3px 8px; border-radius: 6px; background: var(--mint-soft); color: var(--mint); }
+.status-tag.live { background: rgba(255, 201, 74, .14); color: var(--gold); }
+
+/* avatars */
+.av { width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center; font-family: var(--display); font-weight: 700; font-size: 13px; color: #fff; flex: none; text-transform: uppercase; letter-spacing: .02em; box-shadow: inset 0 0 0 2px rgba(255,255,255,.12); }
+.av.lg { width: 52px; height: 52px; font-size: 18px; }
+.av.sm { width: 26px; height: 26px; font-size: 10px; }
+
+/* hero: game of the week */
+.hero { background: radial-gradient(120% 140% at 0% 0%, rgba(0, 209, 181, .16), transparent 55%), radial-gradient(120% 140% at 100% 100%, rgba(90, 169, 255, .12), transparent 55%), var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 20px; display: grid; gap: 16px; }
+.hero-top { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; }
+.eyebrow { font-size: 12px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--mint); }
+.hero-game { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); align-items: center; gap: 14px; }
+.hteam { display: flex; align-items: center; gap: 12px; min-width: 0; }
+.hteam.r { flex-direction: row-reverse; text-align: right; }
+.hteam .nm { font-family: var(--display); font-weight: 700; font-size: clamp(16px, 2.4vw, 22px); line-height: 1.15; overflow-wrap: break-word; }
+.hteam .hrec { color: var(--muted); font-size: 13px; }
+.hscore { display: flex; align-items: center; gap: 14px; font-family: var(--mono); font-weight: 700; font-size: clamp(26px, 5vw, 44px); font-variant-numeric: tabular-nums; }
+.hscore .vs { font-family: var(--body); font-size: 12px; color: var(--dim); font-weight: 600; }
+.hscore .lead { color: var(--mint); }
+.wp { height: 8px; border-radius: 99px; background: var(--card2); overflow: hidden; display: flex; }
+.wp i { display: block; height: 100%; background: var(--mint); }
+.wp b { display: block; height: 100%; background: var(--wr); margin-left: auto; }
+@media (max-width: 560px) {
+  .hero-game { grid-template-columns: minmax(0, 1fr); }
+  .hteam.r { flex-direction: row; text-align: left; }
+  .hscore { justify-content: center; order: 3; }
+}
+
+.awards { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+@media (max-width: 860px) { .awards { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.award { background: var(--bg2); border: 1px solid var(--line); border-radius: 12px; padding: 12px; display: grid; gap: 4px; min-width: 0; }
+.award .k { font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.award .v { font-family: var(--display); font-weight: 700; font-size: 16px; overflow-wrap: anywhere; line-height: 1.2; }
+.award .s { font-size: 12.5px; color: var(--muted); overflow-wrap: anywhere; }
+.award .num { font-family: var(--mono); color: var(--mint); }
+
+/* matchup cards */
+.games { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+@media (max-width: 820px) { .games { grid-template-columns: minmax(0, 1fr); } }
+.game { background: var(--card); border: 1px solid var(--line); border-radius: var(--r); overflow: hidden; min-width: 0; }
+.game > button { all: unset; box-sizing: border-box; display: grid; gap: 10px; padding: 14px; width: 100%; cursor: pointer; }
+.game > button:focus-visible { outline: 2px solid var(--mint); outline-offset: -2px; }
+.game:hover { border-color: #3a4664; }
+.row { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 10px; align-items: center; }
+.row .nm { font-weight: 600; overflow-wrap: anywhere; line-height: 1.2; }
+.row .u { color: var(--muted); font-size: 12px; }
+.row .pts { font-family: var(--mono); font-weight: 700; font-size: 20px; font-variant-numeric: tabular-nums; }
+.row.win .pts { color: var(--mint); }
+.row.lose .pts { color: var(--muted); }
+.gfoot { display: flex; justify-content: space-between; align-items: center; color: var(--muted); font-size: 12px; gap: 8px; flex-wrap: wrap; }
+.gfoot .chev { transition: transform .2s; }
+.game.open .gfoot .chev { transform: rotate(180deg); }
+.lineup { border-top: 1px solid var(--line); background: var(--bg2); padding: 10px 12px 12px; display: grid; gap: 2px; }
+.lrow { display: grid; grid-template-columns: minmax(0, 1fr) auto 44px auto minmax(0, 1fr); gap: 8px; align-items: center; padding: 5px 0; border-bottom: 1px solid rgba(44, 54, 80, .6); font-size: 13px; }
+.lrow:last-child { border-bottom: 0; }
+.lrow .p { min-width: 0; overflow-wrap: anywhere; line-height: 1.2; }
+.lrow .p small { display: block; color: var(--dim); font-size: 11px; }
+.lrow .p.r { text-align: right; }
+.lrow .n { font-family: var(--mono); font-variant-numeric: tabular-nums; font-weight: 700; min-width: 40px; }
+.lrow .n.r { text-align: left; }
+.lrow .n.l { text-align: right; }
+.lrow .n.hi { color: var(--mint); }
+.lrow.tot { font-weight: 600; color: var(--muted); }
+.slot { justify-self: center; font-size: 10px; font-weight: 800; letter-spacing: .04em; border-radius: 6px; padding: 3px 0; width: 44px; text-align: center; color: #0f1522; }
+.QB { background: var(--qb); } .RB { background: var(--rb); } .WR { background: var(--wr); } .TE { background: var(--te); } .FLEX { background: var(--flex); } .OTH { background: var(--oth); }
+
+/* standings */
+.tablecard { background: var(--card); border: 1px solid var(--line); border-radius: var(--r); overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 620px; }
+th { text-align: left; font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); padding: 12px 10px; border-bottom: 1px solid var(--line); white-space: nowrap; }
+td { padding: 10px; border-bottom: 1px solid rgba(44, 54, 80, .6); vertical-align: middle; }
+tr:last-child td { border-bottom: 0; }
+td.n, th.n { text-align: right; font-family: var(--mono); font-variant-numeric: tabular-nums; white-space: nowrap; }
+th.n { font-family: var(--body); }
+.seed { width: 26px; height: 26px; border-radius: 8px; display: grid; place-items: center; font-weight: 700; font-size: 12px; background: var(--card2); color: var(--muted); }
+tr.in .seed { background: var(--mint-soft); color: var(--mint); }
+tr.cutline td { border-bottom: 2px dashed var(--mint); }
+.tcell { display: flex; align-items: center; gap: 10px; min-width: 0; }
+.tcell .nm { font-weight: 600; line-height: 1.2; }
+.tcell .u { color: var(--muted); font-size: 12px; }
+.form { display: flex; gap: 4px; justify-content: flex-end; }
+.form i { width: 18px; height: 18px; border-radius: 5px; display: grid; place-items: center; font-style: normal; font-size: 10px; font-weight: 800; font-family: var(--body); }
+.form i.W { background: var(--mint-soft); color: var(--mint); }
+.form i.L { background: rgba(255, 79, 123, .14); color: var(--loss); }
+.form i.T { background: var(--card2); color: var(--muted); }
+.pfbar { width: 90px; height: 6px; border-radius: 9px; background: var(--card2); overflow: hidden; display: inline-block; vertical-align: middle; margin-left: 8px; }
+.pfbar i { display: block; height: 100%; background: linear-gradient(90deg, #0a8f9e, var(--mint)); }
+.legend { color: var(--muted); font-size: 12.5px; display: flex; gap: 14px; flex-wrap: wrap; }
+.legend span::before { content: ""; display: inline-block; width: 14px; border-top: 2px dashed var(--mint); vertical-align: middle; margin-right: 6px; }
+
+/* moves */
+.chips { display: flex; gap: 8px; flex-wrap: wrap; }
+.chip { border: 1px solid var(--line); background: var(--card); border-radius: 999px; padding: 6px 12px; font-size: 13px; font-weight: 600; color: var(--muted); cursor: pointer; }
+.chip[aria-pressed="true"] { background: var(--mint); color: var(--mint-ink); border-color: var(--mint); }
+.feed { display: grid; gap: 12px; }
+.tx { background: var(--card); border: 1px solid var(--line); border-radius: var(--r); padding: 14px; display: grid; gap: 12px; min-width: 0; }
+.txhead { display: flex; justify-content: space-between; gap: 8px; align-items: center; color: var(--muted); font-size: 12px; flex-wrap: wrap; }
+.kind { font-size: 11px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; padding: 3px 8px; border-radius: 6px; }
+.kind.trade { background: rgba(181, 140, 255, .16); color: var(--flex); }
+.kind.waiver { background: rgba(90, 169, 255, .14); color: var(--wr); }
+.kind.free_agent { background: var(--mint-soft); color: var(--mint); }
+.sides { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px; }
+.side { background: var(--bg2); border-radius: 10px; padding: 10px; display: grid; gap: 8px; min-width: 0; align-content: start; }
+.side-h { display: flex; align-items: center; gap: 8px; font-weight: 600; min-width: 0; }
+.side-h span { overflow-wrap: anywhere; }
+.side-h small { color: var(--muted); font-weight: 500; }
+.asset { display: flex; align-items: center; gap: 8px; font-size: 13.5px; min-width: 0; }
+.asset .slot { width: 34px; flex: none; }
+.asset .t { color: var(--dim); font-size: 12px; }
+.asset .pick { width: 34px; flex: none; text-align: center; font-size: 10px; font-weight: 800; padding: 3px 0; border-radius: 6px; background: var(--gold); color: #2a1e00; }
+.asset .plus { color: var(--mint); font-weight: 800; width: 14px; text-align: center; flex: none; }
+.asset .minus { color: var(--loss); font-weight: 800; width: 14px; text-align: center; flex: none; }
+.simple { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 10px; align-items: start; }
+.simple .who { font-weight: 600; }
+.simple .bid { font-family: var(--mono); color: var(--gold); font-size: 12px; margin-left: 6px; }
+.empty { color: var(--muted); background: var(--card); border: 1px dashed var(--line); border-radius: var(--r); padding: 18px; text-align: center; }
+
+/* recap */
+.recap { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 18px; align-items: start; }
+@media (max-width: 900px) { .recap { grid-template-columns: minmax(0, 1fr); } }
+.panel { background: var(--card); border: 1px solid var(--line); border-radius: var(--r); overflow: hidden; min-width: 0; }
+.panel-h { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 12px 14px; border-bottom: 1px solid var(--line); flex-wrap: wrap; }
+.btn { border: 0; border-radius: 10px; padding: 10px 16px; font-weight: 700; font-size: 14px; cursor: pointer; display: inline-flex; align-items: center; gap: 8px; }
+.btn.primary { background: var(--mint); color: var(--mint-ink); }
+.btn.primary:hover { filter: brightness(1.08); }
+.btn.ghost { background: var(--card2); color: var(--ink); }
+.btn:disabled { opacity: .45; cursor: not-allowed; filter: none; }
+textarea { width: 100%; min-height: 480px; border: 0; resize: vertical; padding: 16px; background: var(--card); color: var(--ink); font: 15px/1.55 var(--body); display: block; }
+textarea::placeholder { color: var(--dim); }
+.count { font-family: var(--mono); font-size: 12px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.count.over { color: var(--loss); }
+.rstatus { padding: 10px 14px; border-top: 1px solid var(--line); font-size: 13px; color: var(--muted); min-height: 40px; }
+.rstatus.err { color: var(--loss); }
+.howto { padding: 16px; display: grid; gap: 14px; font-size: 14px; color: var(--muted); }
+.howto ol { margin: 0; padding-left: 20px; display: grid; gap: 8px; }
+.howto strong { color: var(--ink); }
+.phone { background: var(--bg2); border-radius: 12px; padding: 12px; font-size: 13px; display: grid; gap: 6px; }
+.bubble { background: #2a6df4; color: #fff; padding: 8px 12px; border-radius: 16px 16px 4px 16px; justify-self: end; max-width: 85%; }
+.bubble.in { background: var(--card2); color: var(--ink); border-radius: 16px 16px 16px 4px; justify-self: start; }
+
+.banner { background: rgba(255, 201, 74, .1); border: 1px solid rgba(255, 201, 74, .35); color: var(--gold); border-radius: 12px; padding: 10px 14px; font-size: 14px; }
+footer { color: var(--dim); font-size: 12.5px; padding-block: 0 40px; display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+@media (prefers-reduced-motion: no-preference) {
+  .game, .chip, .tab { transition: border-color .15s, background .15s, color .15s; }
+  .view { animation: up .25s ease-out; }
+  @keyframes up { from { transform: translateY(4px); } to { transform: none; } }
+}
+
+
+
+/* shared bits */
+.nextg { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); gap: 8px; align-items: center; font-size: 13.5px; padding: 8px 10px; background: var(--bg2); border-radius: 10px; }
+.nextg .t { display: flex; align-items: center; gap: 8px; min-width: 0; }
+.nextg .t.r { flex-direction: row-reverse; text-align: right; }
+.nextg .t span { overflow-wrap: break-word; min-width: 0; line-height: 1.2; }
+.nextg .t small { display: block; color: var(--muted); font-size: 11.5px; }
+.nextg .vs { color: var(--dim); font-size: 11px; font-weight: 700; }
+.nextg.big { box-shadow: inset 0 0 0 1px rgba(255, 201, 74, .45); }
+.flag { font-size: 10px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; color: var(--gold); }
+.st { font-size: 10.5px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; padding: 3px 7px; border-radius: 6px; white-space: nowrap; }
+.st.clinched { background: var(--mint); color: var(--mint-ink); }
+.st.in { background: var(--mint-soft); color: var(--mint); }
+.st.bubble { background: rgba(255, 201, 74, .14); color: var(--gold); }
+.st.out { background: rgba(255, 79, 123, .12); color: var(--loss); }
+.st.alive { background: var(--card2); color: var(--muted); }
+.opps { color: var(--muted); font-size: 12.5px; }
+/* lead storyline */
+.story-lead { display: grid; gap: 16px; }
+.story-lead .lbl { font-size: 11.5px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: var(--gold); }
+.story-lead h3 { font-family: var(--display); font-weight: 800; font-size: clamp(24px, 3.6vw, 34px); line-height: 1.1; margin: 0; text-wrap: balance; }
+.figs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; }
+@media (max-width: 640px) { .figs { grid-template-columns: minmax(0, 1fr); } }
+.fig { background: var(--card); padding: 14px 16px; display: grid; gap: 4px; align-content: start; }
+.fig b { font-family: var(--mono); font-size: clamp(20px, 3vw, 28px); color: var(--gold); font-variant-numeric: tabular-nums; line-height: 1.1; }
+.fig span { font-size: 12.5px; color: var(--muted); line-height: 1.35; }
+.story-lead p { font-size: 17px; line-height: 1.7; max-width: 66ch; margin: 0; }
+.story-lead p:first-of-type::first-letter { font-family: var(--display); font-weight: 800; font-size: 3.1em; float: left; line-height: .9; margin: 4px 10px 0 0; color: var(--gold); }
+.byline2 { display: flex; gap: 8px; flex-wrap: wrap; font-size: 13px; color: var(--dim); }
+.byline2 b { color: var(--muted); font-weight: 600; }
+/* weekly issue */
+.mast { display: flex; align-items: center; gap: 12px; padding-block: 12px; flex-wrap: wrap; }
+.mast .brand h1 { letter-spacing: .02em; }
+.issue { max-width: 860px; margin: 0 auto; width: 100%; display: grid; gap: 34px; padding-block: 26px 56px; }
+.cover { display: grid; gap: 12px; padding: 26px 24px; border-radius: 22px; border: 1px solid var(--line);
+  background: radial-gradient(120% 140% at 0% 0%, rgba(0, 209, 181, .18), transparent 55%), radial-gradient(120% 140% at 100% 100%, rgba(90, 169, 255, .14), transparent 55%), var(--card); }
+.kicker { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; font-size: 12px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--mint); }
+.cover h2 { font-family: var(--display); font-weight: 800; font-size: clamp(30px, 5.2vw, 48px); line-height: 1.05; margin: 0; text-wrap: balance; letter-spacing: -.01em; }
+.dek { font-size: clamp(16px, 2vw, 19px); color: var(--muted); line-height: 1.45; max-width: 60ch; margin: 0; }
+.posted { font-size: 13px; color: var(--dim); }
+.lede { font-size: 17px; line-height: 1.65; max-width: 66ch; margin: 0; }
+.lede::first-letter { font-family: var(--display); font-weight: 800; font-size: 3.1em; float: left; line-height: .9; margin: 4px 10px 0 0; color: var(--mint); }
+
+.lbl2 { font-size: 11.5px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: var(--mint); margin-bottom: -22px; }
+.numbers { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; }
+@media (max-width: 860px) { .numbers { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.num { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 12px; display: grid; gap: 3px; min-width: 0; align-content: start; }
+.num .k { font-size: 10.5px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.num .v { font-family: var(--mono); font-size: 22px; font-weight: 700; color: var(--mint); font-variant-numeric: tabular-nums; }
+.num .w { font-size: 13px; font-weight: 600; overflow-wrap: break-word; line-height: 1.25; }
+.num .s { font-size: 12px; color: var(--muted); overflow-wrap: break-word; }
+
+.sec { display: grid; gap: 14px; }
+.sec > header { display: grid; gap: 2px; border-top: 2px solid var(--line); padding-top: 14px; }
+.sec > header .lbl { font-size: 11.5px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: var(--mint); }
+.sec > header h3 { font-family: var(--display); font-weight: 700; font-size: 24px; margin: 0; line-height: 1.15; }
+.prose { font-size: 16px; line-height: 1.65; max-width: 66ch; margin: 0; }
+
+.story { background: var(--card); border: 1px solid var(--line); border-radius: var(--r); overflow: hidden; min-width: 0; }
+.story .sb { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 6px 12px; padding: 14px 16px; background: var(--bg2); border-bottom: 1px solid var(--line); }
+.story .sb .row { grid-column: 1 / -1; }
+.story .txt { padding: 14px 16px 6px; display: grid; gap: 6px; }
+.story h4 { font-family: var(--display); font-size: 18px; margin: 0; line-height: 1.25; }
+.story p { margin: 0; font-size: 15px; line-height: 1.6; color: var(--ink); }
+.story .more { all: unset; cursor: pointer; margin: 6px 16px 14px; font-size: 13px; font-weight: 600; color: var(--mint); }
+.story .more:focus-visible { outline: 2px solid var(--mint); outline-offset: 2px; }
+.pend { font-size: 10.5px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; color: var(--gold); }
+
+.wirelist { display: grid; gap: 6px; }
+.wirerow { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; font-size: 13.5px; background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 8px 10px; }
+.wirerow .who { font-weight: 600; margin-right: 4px; }
+
+.ahead { display: grid; gap: 8px; }
+.ahead .nextg { grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); background: var(--card); border: 1px solid var(--line); }
+.ahead .note { grid-column: 1 / -1; color: var(--muted); font-size: 13.5px; line-height: 1.5; border-top: 1px solid var(--line); padding-top: 8px; margin-top: 2px; }
+.closer { font-family: var(--display); font-weight: 700; font-size: 20px; text-align: center; color: var(--mint); margin: 0; }
+
+.textver { background: var(--card); border: 1px solid var(--line); border-radius: var(--r); overflow: hidden; }
+.textver summary { cursor: pointer; padding: 14px 16px; font-weight: 700; display: flex; justify-content: space-between; gap: 10px; align-items: center; list-style: none; }
+.textver summary::-webkit-details-marker { display: none; }
+.textver summary span { color: var(--muted); font-weight: 500; font-size: 13px; }
+.textver pre { margin: 0; padding: 16px; white-space: pre-wrap; font: 14px/1.55 var(--body); border-top: 1px solid var(--line); background: var(--bg2); overflow-wrap: anywhere; }
+.textver .bar2 { display: flex; justify-content: flex-end; gap: 10px; align-items: center; padding: 10px 16px; border-top: 1px solid var(--line); }
+.textver .bar2 span { color: var(--muted); font-size: 12.5px; margin-right: auto; }
+
+.archive { display: grid; gap: 8px; }
+.archive a { display: grid; grid-template-columns: 74px minmax(0, 1fr); gap: 12px; align-items: center; padding: 12px 14px; border-radius: 12px; background: var(--card); border: 1px solid var(--line); color: var(--ink); text-decoration: none; }
+.archive a:hover { border-color: #3a4664; }
+.archive a[aria-current="page"] { border-color: var(--mint); }
+.archive .wk { font-family: var(--display); font-weight: 800; font-size: 15px; color: var(--mint); }
+.archive .hd { font-weight: 600; line-height: 1.3; }
+.archive .dt { color: var(--muted); font-size: 12px; }
+.tablecard table { min-width: 560px; }
+</style>
+
+<div class="top">
+  <div class="gut">
+    <div class="mast">
+      <svg class="logo" viewBox="0 0 64 72" role="img" aria-label="ZBT Dynasty Y3 Recap logo"><defs><linearGradient id="zbtg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#00d1b5"/><stop offset="1" stop-color="#0a6f8e"/></linearGradient></defs><path d="M32 2 L60 12 V36 C60 54 47 65 32 70 C17 65 4 54 4 36 V12 Z" fill="url(#zbtg)"/><path d="M32 7.5 L55 16 V36 C55 50.5 44.5 60 32 64.5 C19.5 60 9 50.5 9 36 V16 Z" fill="none" stroke="#04201c" stroke-opacity=".35" stroke-width="1.4"/><path d="M32 11 l1.6 3.3 3.6.5-2.6 2.5.6 3.6-3.2-1.7-3.2 1.7.6-3.6-2.6-2.5 3.6-.5z" fill="#ffc94a"/><text x="32" y="40" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-weight="800" font-size="18" letter-spacing=".5" fill="#04201c">ZBT</text><g stroke="#04201c" stroke-width="1.8" stroke-linecap="round"><line x1="22" y1="46" x2="42" y2="46"/><line x1="26" y1="43.5" x2="26" y2="48.5"/><line x1="32" y1="43.5" x2="32" y2="48.5"/><line x1="38" y1="43.5" x2="38" y2="48.5"/></g><text x="32" y="59" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-weight="800" font-size="8.5" letter-spacing="1" fill="#04201c">Y3</text></svg>
+      <div class="brand">
+        <h1>ZBT DYNASTY Y3 RECAP</h1>
+        <div class="sub" id="lsub">The weekly recap of the ZBT dynasty league</div>
+      </div>
+      <div class="top-right">
+        <select id="issueSel" class="weeksel" aria-label="Choose an issue"></select>
+      </div>
+    </div>
+  </div>
+</div>
+
+<main class="gut">
+  <div class="issue" id="issue">
+    <div class="empty">Loading this week's issue…</div>
+  </div>
+</main>
+
+<footer class="gut">
+  <span>ZBT DYNASTY Y3 RECAP. Unofficial, written for the ZBT Dynasty league.</span>
+  <span id="foot">Stats from the public Sleeper API.</span>
+</footer>
+
+<script>
+(() => {
+  const $ = id => document.getElementById(id);
+  const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+  const f1 = n => (Math.round(n * 100) / 100).toString();
+  const ordS = n => ["th","st","nd","rd"][(n % 100 - 20) % 10] || ["th","st","nd","rd"][n % 100] || "th";
+  const rnd = r => r + (["th","st","nd","rd"][r] || "th");
+  const COLORS = ["#e2556f","#2f9e8f","#4c7be0","#e0913a","#8d5ee0","#3fa65a","#d4568f","#2a8fbf","#c7703a","#6a6fe0","#a08a2e","#3aa0a0"];
+  const fmtDay = s => { const d = new Date(s); return isNaN(d) ? "" : d.toLocaleDateString([], { weekday: "long", month: "long", day: "numeric" }); };
+  const fmtShort = s => { const d = new Date(s); return isNaN(d) ? "" : d.toLocaleDateString([], { month: "short", day: "numeric" }); };
+
+  let L = null, issues = [], cache = {}, avatarBlocked = false, liveOff = false;
+  const LID = "1312300819000881152", API = "https://api.sleeper.app/v1";
+  async function tryLive(path) {
+    if (liveOff) throw new Error("off");
+    const ac = new AbortController(); const t = setTimeout(() => ac.abort(), 4000);
+    try { const r = await fetch(API + path, { signal: ac.signal }); if (!r.ok) throw new Error("http"); return await r.json(); }
+    catch (e) { liveOff = true; throw e; } finally { clearTimeout(t); }
+  }
+  async function loadWeek(w) {
+    if (cache[w]) return cache[w];
+    // On the league's own website, recent weeks come straight from Sleeper. Where outside requests are blocked, the published snapshot is used.
+    const partial = issues.some(x => x.week === w && x.status !== "final");
+    if (L && w >= L.nfl_week - 1 && !liveOff && !partial) {
+      try {
+        const [m, tx] = await Promise.all([tryLive(`/league/${LID}/matchups/${w}`), w <= L.nfl_week ? tryLive(`/league/${LID}/transactions/${w}`) : []]);
+        cache[w] = { week: w, matchups: m, transactions: (tx || []).filter(t => t.status === "complete"), live: true };
+        return cache[w];
+      } catch (e) {}
+    }
+    try { const r = await fetch(`data/week-${w}.json`); if (r.ok) cache[w] = await r.json(); } catch (e) {}
+    return cache[w];
+  }
+
+  const T = rid => L.teams.find(t => t.roster_id === rid);
+  const tname = rid => { const t = T(rid); return t ? ((t.team_name || "").trim() || t.user) : `Team ${rid}`; };
+  const uname = rid => { const t = T(rid); return t ? "@" + t.user : ""; };
+  const P = id => L.players[id];
+  const pname = id => { const p = P(id); if (p) return p.n; return /^[A-Z]{2,3}$/.test(id) ? `${id} D/ST` : `Player ${id}`; };
+  const posCls = pos => ["QB","RB","WR","TE"].includes(pos) ? pos : "OTH";
+
+  function avatar(rid, size) {
+    const nm = tname(rid).replace(/[^\p{L}\p{N} ]/gu, " ").trim();
+    const parts = nm.split(/\s+/).filter(Boolean).filter((w, i, arr) => !(i === 0 && arr.length > 1 && /^the$/i.test(w)));
+    const ini = parts.length > 1 ? parts[0][0] + parts[1][0] : (parts[0] || "?").slice(0, 2);
+    const a = el("span", "av" + (size ? " " + size : ""), ini);
+    a.style.background = COLORS[(rid - 1) % COLORS.length];
+    a.setAttribute("aria-hidden", "true");
+    const t = T(rid), src = t && t.avatar;
+    if (src && /^https:\/\/sleepercdn\.com\//.test(src) && !avatarBlocked) {
+      const img = new Image(); img.alt = ""; img.referrerPolicy = "no-referrer";
+      img.onload = () => { a.textContent = ""; a.append(img); };
+      img.onerror = () => { avatarBlocked = true; };
+      img.src = src;
+    }
+    return a;
+  }
+  function pairs(ms) {
+    const by = {};
+    for (const m of ms || []) { if (m.matchup_id == null) continue; (by[m.matchup_id] ||= []).push(m); }
+    return Object.values(by).filter(g => g.length === 2);
+  }
+  const benchPts = m => { const s = new Set(m.starters || []); return Object.entries(m.players_points || {}).reduce((t, [id, p]) => s.has(id) ? t : t + p, 0); };
+  function teamWeek(m) {
+    const slots = L.league.slots || [];
+    const starters = (m.starters || []).map((id, i) => ({ id, slot: slots[i] || "FLEX", pts: (m.starters_points || [])[i] ?? 0 }));
+    const startSet = new Set(starters.map(s => s.id));
+    const bench = Object.entries(m.players_points || {}).filter(([id]) => !startSet.has(id)).map(([id, pts]) => ({ id, pts })).sort((a, b) => b.pts - a.pts);
+    const ranked = starters.filter(s => s.id && s.id !== "0").slice().sort((a, b) => b.pts - a.pts);
+    return { rid: m.roster_id, pts: m.points || 0, starters, ranked, bench, benchTotal: bench.reduce((t, b) => t + b.pts, 0) };
+  }
+  function winnerIdx(a, b) { const d = (a.pts - b.pts) || (a.benchTotal - b.benchTotal); return d > 0 ? 0 : d < 0 ? 1 : -1; }
+  async function standingsThrough(w) {
+    const rec = {}; for (const t of L.teams) rec[t.roster_id] = { rid: t.roster_id, w: 0, l: 0, t: 0, pf: 0, pa: 0, form: [] };
+    for (let i = 1; i <= w; i++) {
+      const d = await loadWeek(i); if (!d) continue;
+      for (const [a, b] of pairs(d.matchups)) {
+        const A = rec[a.roster_id], B = rec[b.roster_id];
+        A.pf += a.points || 0; B.pf += b.points || 0; A.pa += b.points || 0; B.pa += a.points || 0;
+        // Exact ties go to the higher bench total, which is how Sleeper settled this league's week 7 tie.
+        const d2 = (a.points - b.points) || (benchPts(a) - benchPts(b));
+        if (d2 > 0) { A.w++; B.l++; A.form.push("W"); B.form.push("L"); } else if (d2 < 0) { B.w++; A.l++; B.form.push("W"); A.form.push("L"); } else { A.t++; B.t++; A.form.push("T"); B.form.push("T"); }
+      }
+    }
+    return Object.values(rec).sort((x, y) => (y.w + y.t / 2) - (x.w + x.t / 2) || y.pf - x.pf);
+  }
+  const recStr = r => r ? `${r.w}-${r.l}${r.t ? "-" + r.t : ""}` : "";
+  async function playoffStatus(table, through) {
+    const cut = L.league.playoff_teams || 6, remaining = {}; L.teams.forEach(t => remaining[t.roster_id] = 0);
+    for (let w = through + 1; w <= L.last_sched; w++) { const d = await loadWeek(w); if (!d) continue; for (const [a, b] of pairs(d.matchups)) { remaining[a.roster_id]++; remaining[b.roster_id]++; } }
+    const lineWins = table[cut - 1] ? table[cut - 1].w + table[cut - 1].t / 2 : 0, out = {};
+    table.forEach((r, i) => {
+      const wins = r.w + r.t / 2, left = remaining[r.rid], max = wins + left, others = table.filter(o => o.rid !== r.rid);
+      const canCatch = others.filter(o => (o.w + o.t / 2) + remaining[o.rid] >= wins).length;
+      const surelyAbove = others.filter(o => (o.w + o.t / 2) > max).length;
+      let status;
+      if (canCatch < cut) status = "clinched"; else if (surelyAbove >= cut) status = "out";
+      else if (i < cut) status = (i >= cut - 2 || (table[cut] && wins - (table[cut].w + table[cut].t / 2) <= 1)) ? "bubble" : "in";
+      else status = lineWins - wins <= left ? "alive" : "out";
+      if (left === 0) status = i < cut ? "clinched" : "out";
+      out[r.rid] = { status, gb: Math.max(0, lineWins - wins) };
+    });
+    return out;
+  }
+  const ST_LABEL = { clinched: "Clinched", in: "In", bubble: "Bubble", alive: "Alive", out: "Out" };
+
+  function lineupEl(a, b) {
+    const lu = el("div", "lineup"); lu.hidden = true;
+    const n = Math.max(a.starters.length, b.starters.length);
+    for (let i = 0; i < n; i++) {
+      const x = a.starters[i], y = b.starters[i]; const slot = (x || y).slot;
+      const r = el("div", "lrow");
+      const pcell = (s, right) => { const d = el("div", "p" + (right ? " r" : "")); if (!s || !s.id || s.id === "0") { d.textContent = "Empty"; return d; } const p = P(s.id); d.append(document.createTextNode(pname(s.id)), el("small", "", p ? `${p.p || ""}${p.t ? " · " + p.t : ""}` : "")); return d; };
+      const ncell = (s, o, side) => el("span", "n " + side + (s && o && s.pts > o.pts ? " hi" : ""), s ? f1(s.pts) : "–");
+      r.append(pcell(x, false), ncell(x, y, "l"), el("span", "slot " + (slot === "FLEX" ? "FLEX" : posCls(slot)), slot === "FLEX" ? "FLX" : slot), ncell(y, x, "r"), pcell(y, true));
+      lu.append(r);
+    }
+    const tr = el("div", "lrow tot");
+    tr.append(el("div", "p", "Bench"), el("span", "n l", f1(a.benchTotal)), el("span", ""), el("span", "n r", f1(b.benchTotal)), el("div", "p r", "Bench"));
+    lu.append(tr);
+    return lu;
+  }
+  function txParts(tx) {
+    return (tx.roster_ids || []).map(rid => {
+      const got = [];
+      for (const [pid, to] of Object.entries(tx.adds || {})) if (to === rid) got.push({ kind: "player", id: pid });
+      for (const p of tx.draft_picks || []) if (p.owner_id === rid) got.push({ kind: "pick", season: p.season, round: p.round, orig: p.roster_id, own: p.roster_id === rid });
+      for (const f of tx.waiver_budget || []) if (f.receiver === rid) got.push({ kind: "faab", amount: f.amount });
+      return { rid, got };
+    });
+  }
+  function assetRow(g, sign) {
+    const d = el("div", "asset");
+    if (sign) d.append(el("span", sign === "+" ? "plus" : "minus", sign === "+" ? "+" : "−"));
+    if (g.kind === "player") { const p = P(g.id); d.append(el("span", "slot " + posCls(p && p.p), (p && p.p) || "—")); const t = el("span"); t.append(document.createTextNode(pname(g.id) + " "), el("span", "t", [p && p.t, p && p.a ? `age ${p.a}` : "", p && p.x === 0 ? "rookie" : ""].filter(Boolean).join(" · "))); d.append(t); }
+    else if (g.kind === "pick") { d.append(el("span", "pick", "PICK")); d.append(el("span", "", `${g.season} ${rnd(g.round)} round${g.own ? " (own pick back)" : ` · via ${tname(g.orig)}`}`)); }
+    else d.append(el("span", "pick", "FAAB"), el("span", "", `$${g.amount}`));
+    return d;
+  }
+  function section(label, title) {
+    const s = el("section", "sec"); const h = el("header"); h.append(el("div", "lbl", label)); if (title) h.append(el("h3", "", title)); s.append(h); return s;
+  }
+
+  async function titleOdds(table, through, seed) {
+    const cut = L.league.playoff_teams || 6; if (cut !== 6 || through < 3) return null;
+    const scores = {}; L.teams.forEach(t => scores[t.roster_id] = []);
+    for (let i = 1; i <= through; i++) { const d = await loadWeek(i); (d && d.matchups || []).forEach(m => scores[m.roster_id] && scores[m.roster_id].push(m.points || 0)); }
+    const stat = {}; for (const [rid, s] of Object.entries(scores)) { const mu = s.reduce((a, b) => a + b, 0) / Math.max(1, s.length); const sd = Math.sqrt(s.reduce((a, b) => a + (b - mu) ** 2, 0) / Math.max(1, s.length - 1)); stat[rid] = { mu, sd: Math.max(12, sd || 20) }; }
+    const sched = []; for (let i = through + 1; i <= L.last_sched; i++) { const d = await loadWeek(i); if (d) sched.push(pairs(d.matchups).map(([a, b]) => [a.roster_id, b.roster_id])); }
+    let st = (seed * 2654435761) >>> 0 || 1; const rand = () => { st = (st + 0x6D2B79F5) >>> 0; let t = st; t = Math.imul(t ^ (t >>> 15), t | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
+    const norm = () => { let u = 0, v = 0; while (!u) u = rand(); while (!v) v = rand(); return Math.sqrt(-2 * Math.log(u)) * Math.cos(2 * Math.PI * v); };
+    const score = rid => Math.max(30, stat[rid].mu + stat[rid].sd * norm());
+    const out = {}; L.teams.forEach(t => out[t.roster_id] = { po: 0, bye: 0, title: 0 });
+    const N = 5000;
+    for (let n = 0; n < N; n++) {
+      const rec = {}; table.forEach(r => rec[r.rid] = { rid: r.rid, w: r.w + r.t / 2, pf: r.pf });
+      for (const wk of sched) for (const [a, b] of wk) { const sa = score(a), sb = score(b); rec[a].pf += sa; rec[b].pf += sb; if (sa > sb) rec[a].w++; else rec[b].w++; }
+      const seeds = Object.values(rec).sort((x, y) => y.w - x.w || y.pf - x.pf).slice(0, 6).map(r => r.rid);
+      seeds.forEach((rid, i) => { out[rid].po++; if (i < 2) out[rid].bye++; });
+      const game = (a, b) => score(a) >= score(b) ? a : b;
+      const w36 = game(seeds[2], seeds[5]), w45 = game(seeds[3], seeds[4]);
+      const low = seeds.indexOf(w36) > seeds.indexOf(w45) ? w36 : w45, high = low === w36 ? w45 : w36;
+      const f1 = game(seeds[0], low), f2 = game(seeds[1], high);
+      out[game(f1, f2)].title++;
+    }
+    for (const o of Object.values(out)) { o.po /= N; o.bye /= N; o.title /= N; }
+    return out;
+  }
+
+  async function renderIssue(iss) {
+    const root = $("issue"); root.replaceChildren();
+    document.querySelectorAll("#issueSel option").forEach(o => o.selected = +o.value === iss.week);
+    const w = iss.week;
+    const d = await loadWeek(w);
+    const final = iss.status === "final";
+    const through = final ? w : w - 1;
+    const games = d ? pairs(d.matchups).map(([a, b]) => [teamWeek(a), teamWeek(b)]) : [];
+    const byTeams = {}; games.forEach(g => { byTeams[g[0].rid] = g; byTeams[g[1].rid] = g; });
+    const prevTable = await standingsThrough(w - 1);
+    const recBefore = {}; prevTable.forEach(r => recBefore[r.rid] = r);
+
+    // cover
+    const cover = el("header", "cover");
+    const k = el("div", "kicker"); k.append(el("span", "", `Issue No. ${w} · ${iss.season || L.league.season} season`)); if (iss.edition) k.append(el("span", "status-tag" + (final ? "" : " live"), iss.edition));
+    cover.append(k, el("h2", "", iss.headline || `Week ${w} recap`));
+    if (iss.dek) cover.append(el("p", "dek", iss.dek));
+    const by = el("div", "byline2"); by.append(el("b", "", "By the ZBT Recap Desk"), el("span", "", "·"), el("span", "", fmtDay(iss.posted))); cover.append(by);
+    root.append(cover);
+    if (!final) root.append(el("div", "banner", "Some games were still being played when this went up. A final edition replaces it once the week is over."));
+    if (iss.storyline) {
+      const sl = el("section", "story-lead"); sl.setAttribute("aria-label", "League storyline");
+      sl.append(el("div", "lbl", "League storyline"));
+      if (iss.storyline.title) sl.append(el("h3", "", iss.storyline.title));
+      if (iss.storyline.figures && iss.storyline.figures.length) { const fg = el("div", "figs"); iss.storyline.figures.forEach(f => { const x = el("div", "fig"); x.append(el("b", "", f.value), el("span", "", f.label)); fg.append(x); }); sl.append(fg); }
+      (iss.storyline.body || []).forEach(p => sl.append(el("p", "", p)));
+      root.append(sl);
+    }
+
+    // numbers
+    if (games.length) {
+      const nums = el("div", "numbers"); nums.setAttribute("aria-label", "The week in numbers"); root.append(el("div", "lbl2", "The week in numbers"));
+      const add = (k, v, w2, s) => { const x = el("div", "num"); x.append(el("div", "k", k), el("div", "v", v), el("div", "w", w2)); if (s) x.append(el("div", "s", s)); nums.append(x); };
+      const all = games.flat();
+      const hi = all.slice().sort((x, y) => y.pts - x.pts)[0], lo = all.slice().sort((x, y) => x.pts - y.pts)[0];
+      const stars = all.flatMap(s => s.ranked.map(p => ({ ...p, rid: s.rid }))).sort((x, y) => y.pts - x.pts);
+      const regrets = all.map(s => { const worst = s.ranked[s.ranked.length - 1], best = s.bench[0]; return worst && best ? { rid: s.rid, gap: best.pts - worst.pts, best } : null; }).filter(Boolean).sort((x, y) => y.gap - x.gap);
+      const close = games.slice().sort((x, y) => Math.abs(x[0].pts - x[1].pts) - Math.abs(y[0].pts - y[1].pts))[0];
+      add("High score", hi.pts.toFixed(2), tname(hi.rid));
+      add("Player of the week", f1(stars[0].pts), pname(stars[0].id), tname(stars[0].rid));
+      add("Closest game", Math.abs(close[0].pts - close[1].pts).toFixed(2), `${tname(close[0].rid)} vs ${tname(close[1].rid)}`);
+      if (regrets[0]) add("Bench regret", f1(regrets[0].best.pts), pname(regrets[0].best.id), `on ${tname(regrets[0].rid)}'s bench`);
+      add("Low score", lo.pts.toFixed(2), tname(lo.rid));
+      root.append(nums);
+    }
+    if (iss.lede) root.append(el("p", "lede", iss.lede));
+
+    // results
+    const res = section("Results", `Week ${w}, game by game`);
+    const order = (iss.games && iss.games.length) ? iss.games : games.map(g => ({ teams: [g[0].rid, g[1].rid] }));
+    for (const gi of order) {
+      const g = byTeams[gi.teams[0]]; if (!g) continue;
+      const [a, b] = g[0].pts >= g[1].pts ? g : [g[1], g[0]];
+      const wi = winnerIdx(a, b);
+      const st = el("article", "story");
+      const sb = el("div", "sb");
+      [a, b].forEach((s, i) => {
+        const row = el("div", "row" + (final && wi !== -1 ? (i === wi ? " win" : " lose") : ""));
+        const t = el("div"); t.append(el("div", "nm", tname(s.rid)), el("div", "u", `${uname(s.rid)} · ${recStr(recBefore[s.rid])}`));
+        row.append(avatar(s.rid), t, el("span", "pts", s.pts.toFixed(2))); sb.append(row);
+      });
+      st.append(sb);
+      const txt = el("div", "txt");
+      if (gi.title) txt.append(el("h4", "", gi.title));
+      if (gi.body) txt.append(el("p", "", gi.body));
+      st.append(txt);
+      const lu = lineupEl(a, b);
+      const more = el("button", "more", "Show both lineups ▾"); more.setAttribute("aria-expanded", "false");
+      more.onclick = () => { lu.hidden = !lu.hidden; more.textContent = lu.hidden ? "Show both lineups ▾" : "Hide lineups ▴"; more.setAttribute("aria-expanded", String(!lu.hidden)); };
+      st.append(more, lu);
+      res.append(st);
+    }
+    root.append(res);
+
+    const table = await standingsThrough(through);
+    const ps = await playoffStatus(table, through);
+    const cut = L.league.playoff_teams || 6;
+
+    // power poll
+    if (iss.power_poll && iss.power_poll.length) {
+      const sec = section("Power poll", `The desk's top ${iss.power_poll.length}`);
+      const prevIss = issues.filter(x => x.week < w && x.power_poll).sort((a, b) => b.week - a.week)[0];
+      const prevRank = {}; if (prevIss) prevIss.power_poll.forEach((x, i) => prevRank[x.team] = i + 1);
+      const poll = el("div", "poll");
+      const ppg = {}; table.forEach(r => { const g = r.w + r.l + r.t; ppg[r.rid] = g ? r.pf / g : 0; });
+      iss.power_poll.forEach((x, i) => {
+        const row = el("div", "pp"); const rk = el("div", "rk", String(i + 1));
+        const pr = prevRank[x.team]; const mv = pr ? pr - (i + 1) : null;
+        rk.append(el("small", mv == null ? "same" : mv > 0 ? "up" : mv < 0 ? "down" : "same", mv == null ? "–" : mv > 0 ? `▲${mv}` : mv < 0 ? `▼${-mv}` : "–"));
+        const info = el("div"); info.style.minWidth = "0"; info.append(el("div", "nm", tname(x.team)), el("div", "why", x.note || ""));
+        const r = table.find(t => t.rid === x.team);
+        row.append(rk, avatar(x.team), info, el("div", "rec2", `${recStr(r)} · ${ppg[x.team] ? ppg[x.team].toFixed(1) : "–"} ppg`));
+        poll.append(row);
+      });
+      sec.append(poll); root.append(sec);
+    }
+
+    // trades + wire
+    const trades = (d && d.transactions || []).filter(t => t.type === "trade");
+    const others = (d && d.transactions || []).filter(t => t.type !== "trade");
+    const gradeFor = tx => { const ids = (tx.roster_ids || []).slice().sort().join(","); return (iss.trade_grades || []).find(g => g.teams.slice().sort().join(",") === ids); };
+    if (trades.length || iss.trades) {
+      const sec = section("Transactions", iss.trades_title || `${trades.length} trade${trades.length === 1 ? "" : "s"}`);
+      if (iss.trades) sec.append(el("p", "prose", iss.trades));
+      for (const tx of trades.slice().sort((a, b) => (a.status_updated || a.created) - (b.status_updated || b.created))) {
+        const card = el("article", "tx"); const sides = el("div", "sides");
+        for (const s of txParts(tx)) {
+          const sd = el("div", "side"); const h = el("div", "side-h"); const nm = el("span"); nm.append(document.createTextNode(tname(s.rid) + " "), el("small", "", "gets")); h.append(avatar(s.rid, "sm"), nm); sd.append(h);
+          const gr = gradeFor(tx); if (gr && gr.grades && gr.grades[s.rid]) h.append(el("span", "grade g" + gr.grades[s.rid][0], gr.grades[s.rid]));
+          s.got.forEach(g => sd.append(assetRow(g))); if (!s.got.length) sd.append(el("div", "asset", "Nothing listed"));
+          sides.append(sd);
+        }
+        card.append(sides);
+        const gr = gradeFor(tx); if (gr && gr.note) { const v = el("div", "verdict"); v.append(el("b", "", "The verdict: "), document.createTextNode(gr.note)); card.append(v); }
+        sec.append(card);
+      }
+      root.append(sec);
+    }
+    if (others.length || iss.wire) {
+      const sec = section("Waivers and free agents", `${others.length} move${others.length === 1 ? "" : "s"}`);
+      if (iss.wire) sec.append(el("p", "prose", iss.wire));
+      const list = el("div", "wirelist");
+      for (const tx of others.slice().sort((a, b) => (a.status_updated || a.created) - (b.status_updated || b.created))) {
+        const rid = (tx.roster_ids || [])[0]; const row = el("div", "wirerow");
+        row.append(avatar(rid, "sm"), el("span", "who", tname(rid)));
+        if (tx.type === "waiver" && tx.settings && tx.settings.waiver_bid != null) row.append(el("span", "bid", `$${tx.settings.waiver_bid}`));
+        Object.keys(tx.adds || {}).forEach(id => row.append(assetRow({ kind: "player", id }, "+")));
+        Object.keys(tx.drops || {}).forEach(id => row.append(assetRow({ kind: "player", id }, "-")));
+        list.append(row);
+      }
+      sec.append(list); root.append(sec);
+    }
+
+    // overreaction of the week
+    if (iss.overreaction && iss.overreaction.take) {
+      const o = iss.overreaction; const sec = section("Overreaction of the Week");
+      const box = el("div", "hot"); box.append(el("blockquote", "", o.take));
+      const v = (o.verdict || "").toLowerCase();
+      box.append(el("span", "vpill" + (/not an over|legit|real/.test(v) ? " ok" : /some|partly|half|mostly/.test(v) ? " mid" : ""), o.verdict || "Verdict"));
+      if (o.body) box.append(el("p", "", o.body));
+      sec.append(box); root.append(sec);
+    }
+
+    // playoff race
+    const race = section("Playoff picture", final ? `Standings after Week ${w}` : `Standings going into Week ${w}`);
+    if (iss.race) race.append(el("p", "prose", iss.race));
+    const tc = el("div", "tablecard"); const tbl = el("table"); const th = el("thead"); const hr = el("tr");
+    ["#", "Team", "W-L", "PF", "GB", "Last 5", "Status"].forEach((x, i) => hr.append(el("th", i >= 2 ? "n" : "", x))); th.append(hr); tbl.append(th);
+    const tb = el("tbody");
+    table.forEach((r, i) => {
+      const tr = el("tr", (i < cut ? "in" : "") + (i === cut - 1 ? " cutline" : ""));
+      const s = el("td"); s.append(el("span", "seed", String(i + 1)));
+      const tcell = el("td"); const c = el("div", "tcell"); c.append(avatar(r.rid, "sm"), el("div", "nm", tname(r.rid))); tcell.append(c);
+      const fm = el("td", "n"); const fd = el("div", "form"); r.form.slice(-5).forEach(x => fd.append(el("i", x, x))); fm.append(fd);
+      const stc = el("td", "n"); stc.append(el("span", "st " + ps[r.rid].status, ST_LABEL[ps[r.rid].status]));
+      tr.append(s, tcell, el("td", "n", recStr(r)), el("td", "n", r.pf.toFixed(1)), el("td", "n", i < cut ? "–" : String(ps[r.rid].gb)), fm, stc);
+      tb.append(tr);
+    });
+    tbl.append(tb); tc.append(tbl); race.append(tc);
+    race.append(el("div", "legend", `Top ${cut} make the playoffs, which start in Week ${L.league.playoff_week_start}. The dashed line is the cut.`));
+    // title odds
+    const odds = await titleOdds(table, through, w);
+    if (odds) {
+      const box = el("div", "odds"); box.setAttribute("aria-label", "Title odds");
+      const h = el("div", "orow h"); h.append(el("span", "", "Team"), el("span", "", "Title odds"), el("span", "n", "Playoffs"), el("span", "n", "Bye"), el("span", "n", "Title")); box.append(h);
+      const pct = v => v >= 0.995 ? ">99%" : v > 0 && v < 0.005 ? "<1%" : `${Math.round(v * 100)}%`;
+      const maxT = Math.max(...Object.values(odds).map(o => o.title), 0.01);
+      Object.entries(odds).sort((a, b) => b[1].title - a[1].title || b[1].po - a[1].po).forEach(([rid, o]) => {
+        const r = el("div", "orow"); const tm = el("div", "tm"); tm.append(avatar(+rid, "sm"), el("span", "", tname(+rid)));
+        const bar = el("div", "bar"); const bi = el("i"); bi.style.width = (o.title / maxT * 100) + "%"; bar.append(bi);
+        r.append(tm, bar, el("span", "n", pct(o.po)), el("span", "n", pct(o.bye)), el("span", "n t", pct(o.title))); box.append(r);
+      });
+      const h3 = el("h3", "", "Title odds"); h3.style.cssText = "font-family:var(--display);font-size:20px;margin:10px 0 0";
+      race.append(h3, box, el("div", "legend", `Model: 5,000 simulations of the rest of the regular season and the bracket, using each team's scoring average and week-to-week spread through Week ${through}.`));
+    }
+    root.append(race);
+
+    // look ahead
+    const nw = w + 1, next = nw <= L.last_sched ? await loadWeek(nw) : null;
+    if (next || (iss.lookahead && iss.lookahead.length)) {
+      const sec = section(`Week ${nw} preview`, "What to watch");
+      const seed = {}; table.forEach((t, i) => seed[t.rid] = i + 1);
+      const notes = {}; (iss.lookahead || []).forEach(x => { notes[x.teams[0]] = x; notes[x.teams[1]] = x; });
+      let gamesN = next ? pairs(next.matchups).map(([a, b]) => [a.roster_id, b.roster_id]) : (iss.lookahead || []).map(x => x.teams);
+      const idx = p => { const n = notes[p[0]]; return n ? (iss.lookahead || []).indexOf(n) : 99; };
+      gamesN.sort((x, y) => idx(x) - idx(y));
+      const box = el("div", "ahead");
+      for (const [a, b] of gamesN) {
+        const g = el("div", "nextg");
+        const mk = (rid, right) => { const dd = el("div", "t" + (right ? " r" : "")); const s = el("span"); s.append(document.createTextNode(tname(rid)), el("small", "", `${seed[rid]}${ordS(seed[rid])} · ${recStr(table.find(t => t.rid === rid))}`)); dd.append(avatar(rid, "sm"), s); return dd; };
+        g.append(mk(a, false), el("div", "vs", "VS"), mk(b, true));
+        const n = notes[a]; if (n && n.note) g.append(el("div", "note", n.note));
+        box.append(g);
+      }
+      sec.append(box); root.append(sec);
+    }
+    if (iss.closer) root.append(el("p", "closer", iss.closer));
+
+    // text version
+    if (iss.text) {
+      const det = el("details", "textver");
+      const sum = el("summary"); sum.append(document.createTextNode("Group text version"), el("span", "", `${[...iss.text].length.toLocaleString()} characters`));
+      const pre = el("pre", "", iss.text);
+      const bar = el("div", "bar2"); bar.append(el("span", "", "The short version for the iMessage thread"));
+      const copy = el("button", "btn ghost", "Copy");
+      copy.onclick = () => { const done = () => { copy.textContent = "Copied"; setTimeout(() => copy.textContent = "Copy", 1800); }; const fb = () => { const r = document.createRange(); r.selectNodeContents(pre); const s = getSelection(); s.removeAllRanges(); s.addRange(r); copy.textContent = "Text selected"; }; try { navigator.clipboard.writeText(iss.text).then(done, fb); } catch (e) { fb(); } };
+      bar.append(copy); det.append(sum, pre, bar); root.append(det);
+    }
+
+    // archive
+    const arch = section("Archive", "Every issue");
+    const list = el("nav", "archive"); list.setAttribute("aria-label", "Past issues");
+    issues.forEach(x => { const a = el("a"); a.href = `#week-${x.week}`; if (x.week === w) a.setAttribute("aria-current", "page"); const t = el("div"); t.append(el("div", "hd", x.headline || `Week ${x.week} recap`), el("div", "dt", fmtDay(x.posted))); a.append(el("span", "wk", `Week ${x.week}`), t); list.append(a); });
+    arch.append(list); root.append(arch);
+  }
+
+  function current() {
+    const m = /^#week-(\d+)$/.exec(location.hash); const w = m ? +m[1] : null;
+    return issues.find(x => x.week === w) || issues[0];
+  }
+  window.addEventListener("hashchange", () => { const i = current(); if (i) { renderIssue(i); window.scrollTo(0, 0); } });
+  $("issueSel").onchange = e => { location.hash = `week-${e.target.value}`; };
+
+  async function boot() {
+    try { L = await (await fetch("data/league.json")).json(); issues = await (await fetch("data/issues.json")).json(); }
+    catch (e) { $("issue").replaceChildren(el("div", "empty", "Couldn't load the recap. Reload the page.")); return; }
+    $("lsub").textContent = `Weekly recap · ${L.league.season} season`;
+    $("foot").textContent = `Stats from the public Sleeper API, as of ${fmtShort(L.generated)}.`;
+    const sel = $("issueSel"); sel.replaceChildren();
+    issues.forEach(x => { const o = el("option", "", `Week ${x.week} · ${fmtShort(x.posted)}`); o.value = x.week; sel.append(o); });
+    if (!issues.length) { $("issue").replaceChildren(el("div", "empty", "The first issue goes up Tuesday morning.")); sel.hidden = true; return; }
+    renderIssue(current());
+  }
+  boot();
+})();
+</script>
+
+</body></html>
