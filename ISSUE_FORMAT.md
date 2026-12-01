@@ -44,7 +44,7 @@ Publish (own domain, once the GitHub repo exists): copy issues/week-N.json into 
 
 ## Season story (`saga`), every issue
 
-The long-form, season-long narrative that sits right after the storyline. It retells the whole season so far as a story, updated every week, so a reader who missed weeks catches up. The page adds a "standings after every week" grid automatically.
+The long-form, season-long narrative that sits right after the storyline. It retells the whole season so far as a story, updated every week, so a reader who missed weeks catches up. The page builds the charts itself: a week-by-week race chart (standings, points, or table), a points-for vs points-against chart, and a trades-per-week chart. Readers step through one chapter at a time; picking a chapter shades its "weeks" on the race chart and highlights its "teams" (roster ids, at most 4, the characters of that chapter) on both charts. Leave "weeks" out of the prologue.
 
 ```json
 "saga": {
@@ -53,10 +53,10 @@ The long-form, season-long narrative that sits right after the storyline. It ret
   "dek": "One sentence framing the chapters.",
   "chapters": [
     {"label": "Prologue · The first two years", "title": "...", "body": ["paragraph", "paragraph"]},
-    {"label": "Chapter I · Weeks 1 to 4", "title": "...", "stat": {"value": "147.7", "label": "what the number means"}, "body": ["paragraph", "paragraph"]}
+    {"label": "Chapter I · Weeks 1 to 4", "weeks": [1, 4], "teams": [9, 11, 5], "title": "...", "stat": {"value": "147.7", "label": "what the number means"}, "body": ["paragraph", "paragraph"]}
   ],
   "next": "One paragraph on what the remaining schedule decides."
 }
 ```
 
-Write 4 to 6 chapters of 2 paragraphs each: a prologue from league history, then stretches of weeks, with the newest week as the last chapter. Carry the same characters through the chapters (the leader, the chaser, the fallen contender, the climber, the defending champion). Every number comes from the data, and every team is covered neutrally. Re-tell earlier chapters each week, tightening them as the season grows, so the story stays about 900 to 1,200 words.
+Write 4 to 6 chapters of 2 paragraphs each: a prologue from league history, then stretches of weeks, with the newest week as the last chapter. Carry the same characters through the chapters (the leader, the chaser, the fallen contender, the climber, the defending champion). Every number comes from the data, and every team is covered neutrally. Re-tell earlier chapters each week, tightening them as the season grows, so the story stays about 800 to 1,000 words (2 short paragraphs per chapter). Let the charts carry the numbers.
