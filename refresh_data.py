@@ -92,6 +92,9 @@ except Exception:
 json.dump(league_doc, open(f"{out}/league.json", "w"), separators=(",", ":"))
 for w, (m, tx) in weeks.items():
     mm = [{k: t.get(k) for k in ("roster_id", "matchup_id", "points", "starters", "starters_points", "players_points")} for t in m]
+    # Commissioner-adjusted scores (custom_points) are the official result when present.
+    for x, t in zip(mm, m):
+        if t.get("custom_points") is not None: x["points"] = round(t["custom_points"], 2); x["adjusted"] = True
     txx = [{k: t.get(k) for k in ("type", "status", "roster_ids", "adds", "drops", "draft_picks", "waiver_budget", "settings", "created", "status_updated")}
            for t in tx if t.get("status") == "complete"]
     json.dump({"week": w, "matchups": mm, "transactions": txx}, open(f"{out}/week-{w}.json", "w"), separators=(",", ":"))

@@ -1,0 +1,285 @@
+{
+ "week": 14,
+ "season": "2026",
+ "status": "final",
+ "edition": "Final · Regular season",
+ "headline": "The Field Is Set, and Points Picked It",
+ "dek": "Four teams finished 7-7 for three playoff spots. Cmarsh02, JmJms and Lisan Al-Caleb got in on points, Grimms waiver drops missed by 12.08, and Pickles took the second bye with the best non-Kwoda score of the season.",
+ "storyline": {
+  "title": "The two-time champion survives the last day",
+  "figures": [
+   {
+    "value": "4",
+    "label": "Teams that finished 7-7, competing for three playoff spots"
+   },
+   {
+    "value": "12.08",
+    "label": "Points scored separating the sixth seed from seventh place"
+   },
+   {
+    "value": "177.74",
+    "label": "Pickles' Week 14 score, the season's highest by anyone but Kwoda"
+   }
+  ],
+  "body": [
+   "The regular season ended with four teams at 7-7 and three playoff spots, so points scored picked the field. Cmarsh02, the two-time champion, beat Nick Kerr 136.52 to 133.54 and got in as the fourth seed with 1,870.72 points, more than any team except Kwoda and Pickles. JmJms won a third straight to take the fifth seed.",
+   "The last spot was decided by 12.08 points. Lisan Al-Caleb lost a fifth straight game, 177.74 to 128.88 to Pickles, and finished 7-7 with 1,569.28 points. Grimms waiver drops lost 146.46 to 120.88 to Kayekid and finished 7-7 with 1,557.20. Lisan started 7-2 and finished 0-5, and still made the playoffs as the sixth seed.",
+   "At the top, the bracket is as expected. Kwoda finished 12-2 with 2,116.92 points and the top seed. Pickles scored 177.74, the season's fourth-highest score and the highest by anyone but Kwoda, to take the second bye at 11-3. Kayekid is the third seed at 10-4. From here on, every round is single elimination."
+  ]
+ },
+ "saga": {
+  "label": "The season so far",
+  "title": "Year Three: A new power, a fading champion, and a field decided by points",
+  "dek": "Six chapters on how Kwoda took the league, how Pickles and Kayekid chased it, how Lisan Al-Caleb fell, and how a two-time champion survived the last day. Pick a chapter and the charts follow the teams in it.",
+  "chapters": [
+   {
+    "label": "Prologue · The first two years",
+    "title": "One champion, one runner-up, twice",
+    "teams": [
+     11,
+     5
+    ],
+    "body": [
+     "Year three began with a pattern. Cmarsh02 won the 2024 title and won it again in 2025 after a 13-1 regular season. Both times bowhello33 finished second, as Wurster loves gingers in 2024 and as Pickles in 2025. Two seasons, the same top two, and ten teams chasing them.",
+     "Nobody stood still over the summer. Twenty-eight trades went through between the offseason and the end of Week 1, more than in any week of the regular season, the deadline included. Fourteen weeks later, the bracket looks very different from the last two Decembers, even though both of those names are still in it."
+    ]
+   },
+   {
+    "label": "Chapter I · Weeks 1 to 4",
+    "weeks": [
+     1,
+     4
+    ],
+    "teams": [
+     9,
+     11,
+     5
+    ],
+    "title": "Kwoda arrives, and the champion looks like itself",
+    "stat": {
+     "value": "147.7",
+     "label": "Kwoda's points per game over the first four weeks. They opened 4-0 and led the standings after every week of the season."
+    },
+    "body": [
+     "Kwoda went 4-0 and never gave up first place. At the time, it wasn't obvious they were the best team. Cmarsh02 went 3-1 and averaged 144.5, with 152.98 in Week 2 and 153.5 in Week 4. Kayekid also opened 3-1, and Nick Kerr started 2-0.",
+     "Pickles started 2-2 despite 173.84 in Week 3, the best score of the first month. The team now called Grimms waiver drops started 0-3 and sat last after Week 1, then put up 155.82 in Week 4, that week's best score, for its first win. After a month, nothing about the race looked settled."
+    ]
+   },
+   {
+    "label": "Chapter II · Weeks 5 to 8",
+    "weeks": [
+     5,
+     8
+    ],
+    "teams": [
+     9,
+     5,
+     3,
+     12
+    ],
+    "title": "The gap opens",
+    "stat": {
+     "value": "208.36",
+     "label": "Kwoda's Week 8 total, the highest score of the season. The three highest scores of the year all belong to Kwoda."
+    },
+    "body": [
+     "Kwoda averaged 165.6 over the second month, with 191.16 in Week 5 and 208.36 in Week 8. Their one loss was to Pickles, 114.76 to 111.5 in Week 6. That win was part of a seven-game Pickles streak, from Week 5 through Week 11, that turned a 2-2 start into the second-best record in the league.",
+     "Lisan Al-Caleb won six straight from Week 4 to Week 9 and climbed to third. Cmarsh02 went 2-2, and one of those wins came against Grimm Reapers in Week 7: 115.0 to 115.0 on the field, and 117.0 to 115.5 after the week's scoring adjustment. Nick Kerr went the other way, averaging 77.2 over these four weeks."
+    ]
+   },
+   {
+    "label": "Chapter III · Weeks 9 to 11",
+    "weeks": [
+     9,
+     11
+    ],
+    "teams": [
+     3,
+     5,
+     11,
+     1
+    ],
+    "title": "The contenders sort themselves out, and one falls off a cliff",
+    "stat": {
+     "value": "43.94",
+     "label": "Lisan Al-Caleb's Week 11 score, the lowest of the season, from a team that was 7-3 at kickoff."
+    },
+    "body": [
+     "Kwoda settled who was best with a 185.06 to 127.58 win over Cmarsh02 in Week 9. Pickles kept winning and reached 9-2, and Kayekid stayed in the top four without ever losing two in a row. Cmarsh02 scored 168.82 in Week 10, that week's best score, then lost to Pickles in Week 11, 137.08 to 128.36.",
+     "Then Lisan Al-Caleb fell off a cliff. They were 7-2 after Week 9 and never won again. The low point was 43.94 against Skatteboo's Army in Week 11, the season's lowest score. Over their last five games, Lisan Al-Caleb averaged 82.6, about 47 points below the 129.2 they averaged through Week 8. The Ho Slapper, after alternating wins and losses for eight straight weeks, won two in a row to reach 6-4."
+    ]
+   },
+   {
+    "label": "Chapter IV · Week 12",
+    "weeks": [
+     12,
+     12
+    ],
+    "teams": [
+     9,
+     10,
+     5,
+     8
+    ],
+    "title": "Deadline night redraws the map",
+    "stat": {
+     "value": "18",
+     "label": "Trades in Week 12, 14 of them in the final hours before the deadline."
+    },
+    "body": [
+     "Kayekid beat Pickles 145.74 to 117.02, with 44.0 from Chuba Hubbard on Monday night, to end the seven-game streak. Kwoda moved to 11-1 behind 48.2 from Jahmyr Gibbs, the best single game by any starter this season, and traded for Dak Prescott hours before the deadline.",
+     "Then the market opened: 18 trades in one week. JmJms made eight of them, including sending DeVonta Smith to Kayekid for rookie Carnell Tate. The 0-3 team, now Grimms waiver drops, added Rhamondre Stevenson and Stefon Diggs for the stretch run. Cmarsh02 made no trades and sat at 6-6, tied with two other teams for the last two spots. The champion was third in the league in points and had allowed the most, a gap that would follow them to the final day."
+    ]
+   },
+   {
+    "label": "Chapter V · Weeks 13 and 14",
+    "weeks": [
+     13,
+     14
+    ],
+    "teams": [
+     11,
+     6,
+     3,
+     8
+    ],
+    "title": "Four teams at 7-7, and points decide it",
+    "stat": {
+     "value": "12.08",
+     "label": "Points scored that separated Lisan Al-Caleb, the sixth seed, from Grimms waiver drops after both finished 7-7."
+    },
+    "body": [
+     "In Week 13, four of six games were decided by under six points. Grimm Reapers handed Kwoda its second loss, 114.56 to 111.42. Grimms waiver drops beat Cmarsh02 132.44 to 128.7, a third straight loss for the champion, and Carnell Tate scored 30.7 against the team that traded him to keep JmJms alive. Lisan Al-Caleb lost a fourth straight, 108.16 to 71.36 to The House Marv Built, and went into the final week holding fourth place by 4.08 points.",
+     "Week 14 left four teams at 7-7 for three spots. Cmarsh02 beat Nick Kerr by 2.98, and with 1,870.72 points it was never in danger on the tiebreak. JmJms won a third straight to finish 7-7, averaging 146.4 over those three games, the best three-week stretch of any team in the league at the end of the season. Lisan Al-Caleb lost a fifth straight, 177.74 to 128.88 to Pickles, and still got in on points. Grimms waiver drops lost to Kayekid and finished seventh, 12.08 points short. Pickles' 177.74, the highest score of the season by anyone other than Kwoda, clinched the second bye. Kayekid won too, but needed Pickles to lose to take the bye, and The Ho Slapper, 6-4 just four weeks earlier, lost a fourth straight and finished eighth."
+    ]
+   }
+  ],
+  "next": "The regular season settled everything except the trophy. Kwoda (12-2) and Pickles (11-3) have byes. In Week 15, Cmarsh02 plays JmJms and Kayekid plays Lisan Al-Caleb, with the winners going to Kwoda and Pickles in the semifinals. bowhello33 has finished second in each of the last two seasons, and Cmarsh02 has won both titles. Kwoda, the best team of this regular season, has won neither, and has three wins to go. They led the league in points by 236.44, finished first after all 14 weeks, and lost only to Pickles and Grimm Reapers. None of that carries into a single-elimination bracket."
+ },
+ "lede": "",
+ "games": [
+  {
+   "teams": [
+    5,
+    3
+   ],
+   "title": "Pickles' best score clinches the bye",
+   "body": "Pickles posted 177.74, their best total of the season, with Jameson Williams (31.5), Chris Olave (27.6), Jared Goff (25.84) and Tony Pollard (24.8) all above 24. Jaxon Smith-Njigba scored 42.1 for Lisan Al-Caleb, the week's top individual score, in a 128.88 loss. That's five straight losses for Lisan, but the points tiebreak still put them in the playoffs."
+  },
+  {
+   "teams": [
+    11,
+    12
+   ],
+   "title": "Cmarsh02 wins by 2.98 to get in",
+   "body": "Cmarsh02 needed a win and got it, 136.52 to 133.54. Jonathan Taylor (23.5), Travis Kelce (23.0) and Khalil Shakir (21.3) led the way, and the loss to Grimms waiver drops a week earlier no longer matters. Nick Kerr posted their best score of the season behind 36.14 from Josh Allen and 25.5 from Ted Hurst III, and came up 2.98 short."
+  },
+  {
+   "teams": [
+    10,
+    8
+   ],
+   "title": "Kayekid ends Grimms waiver drops' run",
+   "body": "Chuba Hubbard scored 39.5 and James Cook III 26.7 as Kayekid won 146.46 to 120.88, the second-best score of the week. DeVonta Smith started and scored zero. Ladd McConkey's 18.0 was the best score in the Grimms waiver drops lineup, and the loss dropped them to seventh, 12.08 points behind Lisan Al-Caleb."
+  },
+  {
+   "teams": [
+    6,
+    1
+   ],
+   "title": "JmJms finishes strong",
+   "body": "JmJms won 142.44 to 122.6 behind Jakobi Meyers (23.8), Carnell Tate (23.2) and Cam Ward (21.54), and has won three straight. That run carried them from 4-7 into the playoffs. The Ho Slapper got 26.6 from Drake London and 26.5 from Anthony Richardson Sr., but lost a fourth straight and finished 6-8."
+  },
+  {
+   "teams": [
+    9,
+    2
+   ],
+   "title": "Kwoda closes at 12-2",
+   "body": "Kwoda won 113.84 to 86.76 with Amon-Ra St. Brown scoring 25.2. It was their second straight total below their 151.2 average, but it gave them a 12-2 finish and the top seed. Skatteboo's Army finished 2-12."
+  },
+  {
+   "teams": [
+    4,
+    7
+   ],
+   "title": "Marv ends on a three-game streak",
+   "body": "The House Marv Built won 97.48 to 77.04 for their third straight win, with Jordan Love scoring 29.28. Justin Herbert's 33.58 stayed on Marv's bench. Grimm Reapers posted the week's lowest score, with Zay Flowers (18.8) on top, while Spencer Rattler's 32.88 sat on their bench."
+  }
+ ],
+ "power_poll": [
+  {
+   "team": 9,
+   "note": "12-2, 151.2 per game, and the top score in 6 of 14 weeks. Their last three weeks averaged 125.9."
+  },
+  {
+   "team": 5,
+   "note": "177.74 to finish the regular season and the second bye at 11-3."
+  },
+  {
+   "team": 10,
+   "note": "138.4 per game over three weeks, the best of any playoff team except JmJms."
+  },
+  {
+   "team": 11,
+   "note": "Third in points scored (1,870.72) and the most points allowed (1,778.96). The champion is in."
+  },
+  {
+   "team": 6,
+   "note": "Three straight wins at 146.4 per game, the best three-week stretch of any team right now."
+  },
+  {
+   "team": 3,
+   "note": "Five straight losses and still the sixth seed. They beat Kayekid 142.62 to 78.12 in Week 7."
+  },
+  {
+   "team": 8,
+   "note": "7-7 and out by 12.08 points, after going 7-4 from an 0-3 start."
+  },
+  {
+   "team": 1,
+   "note": "Four straight losses closed a season that stood at 6-4 after Week 10."
+  },
+  {
+   "team": 4,
+   "note": "Three straight wins to finish, and 114.8 per game over three weeks."
+  },
+  {
+   "team": 12,
+   "note": "A season-high 133.54 in the finale, 2.98 short of knocking out the champion."
+  },
+  {
+   "team": 7,
+   "note": "Beat Kwoda in Week 13, then posted the week's low score in Week 14. Finished 5-9."
+  },
+  {
+   "team": 2,
+   "note": "2-12 and 82.1 per game. The offseason starts now."
+  }
+ ],
+ "overreaction": {
+  "take": "Lisan Al-Caleb doesn't deserve a playoff spot.",
+  "verdict": "Mostly an overreaction",
+  "body": "Lisan lost its last five games and averaged 98.1 over the last three weeks. The rules don't care about form, though: Lisan went 7-7, and 1,569.28 points beat Grimms waiver drops' 1,557.20 on the tiebreak. Lisan's all-play record is 77-77, better than Grimms waiver drops' 75-79. And Lisan beat their first-round opponent, Kayekid, 142.62 to 78.12 in Week 7. Lisan made the playoffs fairly. Whether they can win a game in them is another question."
+ },
+ "wire": "A quiet final week, with six free-agent moves and no waiver claims. Lisan Al-Caleb added Andy Dalton for quarterback depth, and Cmarsh02 dropped Aaron Rodgers for Nick Westbrook-Ikhine.",
+ "race": "The bracket is set. Kwoda (12-2) is the top seed and Pickles (11-3) the second, and both have first-round byes. Kayekid (10-4) is the third seed. Cmarsh02, JmJms and Lisan Al-Caleb are seeds four through six, all 7-7 and ordered by points scored. Grimms waiver drops also finished 7-7 and missed out on points. In Week 15, the 4-5 winner plays Kwoda and the 3-6 winner plays Pickles in the semifinals.",
+ "lookahead": [
+  {
+   "teams": [
+    11,
+    6
+   ],
+   "note": "Playoffs, round 1: a Week 12 rematch. JmJms won that game 168.02 to 134.26, and has won three straight since. The winner plays Kwoda."
+  },
+  {
+   "teams": [
+    10,
+    3
+   ],
+   "note": "Playoffs, round 1: Kayekid has averaged 138.4 over three weeks, and Lisan Al-Caleb has lost five straight. But Lisan beat Kayekid 142.62 to 78.12 in Week 7. The winner plays Pickles."
+  }
+ ],
+ "closer": "Fourteen weeks set the field. Three more decide the title.",
+ "text": "🏈 ZBT WEEK 14 RECAP: THE FIELD IS SET 🏈\nThe regular season is over. Cmarsh, the two-time champ, got in on the last day. Four teams finished 7-7 for three spots, and points scored decided who made it.\n\n📊 RESULTS\n• Pickles 177.74 def. Lisan 128.88. Pickles' season-high score, and it clinched the 2nd bye. Jameson Williams 31.5, Olave 27.6\n• Kayekid 146.46 def. Grimms waiver drops 120.88. Chuba 39.5. The loss knocked GWD out\n• JmJms 142.44 def. Ho Slapper 122.6. JmJms has won 3 straight. Ho Slapper has lost 4 straight and is out\n• Cmarsh 136.52 def. Nick Kerr 133.54. Won by 2.98 to get in. Kerr's 133.54 was his best score of the season\n• Kwoda 113.84 def. Skatteboo 86.76. Kwoda finishes 12-2\n• Marv 97.48 def. Grimm 77.04. Marv has won 3 straight to close the season. Herbert scored 33.58 on Marv's bench\n\n🔥 TOP 3: JSN 42.1 (for Lisan, in a loss) | Chuba 39.5 | Josh Allen 36.14\n🥶 LOW: Grimm 77.04\n\n⚖️ THE TIEBREAK\nCmarsh, JmJms, Lisan and GWD all finished 7-7. Points scored decided seeds 4 through 6:\nCmarsh 1,870.72 | JmJms 1,615.74 | Lisan 1,569.28 | GWD 1,557.20 ❌\nGWD missed by 12.08 points. Lisan lost its last 5 games and still got in\n\n🏆 FINAL STANDINGS\n1. Kwoda 12-2 (bye)\n2. Pickles 11-3 (bye)\n3. Kayekid 10-4\n4. Cmarsh 7-7\n5. JmJms 7-7\n6. Lisan 7-7\n---------\n7. GWD 7-7\n8. Ho Slapper 6-8\n9. Grimm 5-9\n10. Nick Kerr 5-9\n11. Marv 5-9\n12. Skatteboo 2-12\n\n🏟️ PLAYOFFS, ROUND 1 (WEEK 15)\n• Cmarsh (4) vs JmJms (5). A Week 12 rematch: JmJms won that one 168.02 to 134.26\n• Kayekid (3) vs Lisan (6). Lisan beat Kayekid 142.62 to 78.12 back in Week 7\nThe winners play Kwoda and Pickles in the semis.\n\nOne and done from here. Set your lineups. 🫡"
+}
