@@ -499,6 +499,7 @@ footer { color: var(--dim); font-size: 12.5px; padding-block: 0 40px; display: f
   }
   function winnerIdx(a, b) { const d = (a.pts - b.pts) || (a.benchTotal - b.benchTotal); return d > 0 ? 0 : d < 0 ? 1 : -1; }
   async function standingsThrough(w) {
+    w = Math.min(w, L.last_sched); // playoff games don't change the regular-season table
     const rec = {}; for (const t of L.teams) rec[t.roster_id] = { rid: t.roster_id, w: 0, l: 0, t: 0, pf: 0, pa: 0, form: [] };
     for (let i = 1; i <= w; i++) {
       const d = await loadWeek(i); if (!d) continue;
@@ -586,8 +587,27 @@ footer { color: var(--dim); font-size: 12.5px; padding-block: 0 40px; display: f
     const s = el("section", "sec"); const h = el("header"); h.append(el("div", "lbl", label)); if (title) h.append(el("h3", "", title)); s.append(h); return s;
   }
 
+  // The winners bracket, round by round: seeds come from the final regular-season table, and
+  // results from the actual scores of each playoff week that has been played.
+  async function weekScore(wk, rid) { const d = await loadWeek(wk); const m = (d && d.matchups || []).find(x => x.roster_id === rid); return m ? (m.points || 0) : null; }
+  async function bracketGames() {
+    const pstart = L.league.playoff_week_start || 15, cut = L.league.playoff_teams || 6;
+    if (cut !== 6) return [];
+    const seeds = (await standingsThrough(L.last_sched)).slice(0, 6).map(r => r.rid);
+    const out = [{ wk: pstart, a: seeds[2], b: seeds[5] }, { wk: pstart, a: seeds[3], b: seeds[4] }];
+    const win = async (g) => { if (L.nfl_week <= g.wk) return null; const sa = await weekScore(g.wk, g.a), sb = await weekScore(g.wk, g.b); return sa == null || sb == null || (sa === 0 && sb === 0) ? null : (sa >= sb ? g.a : g.b); };
+    const w36 = await win(out[0]), w45 = await win(out[1]);
+    if (w36 && w45) {
+      const low = seeds.indexOf(w36) > seeds.indexOf(w45) ? w36 : w45, high = low === w36 ? w45 : w36;
+      const s1 = { wk: pstart + 1, a: seeds[0], b: low }, s2 = { wk: pstart + 1, a: seeds[1], b: high }; out.push(s1, s2);
+      const f1 = await win(s1), f2 = await win(s2); if (f1 && f2) out.push({ wk: pstart + 2, a: f1, b: f2, final: true });
+    }
+    return out;
+  }
   async function titleOdds(table, through, seed) {
     const cut = L.league.playoff_teams || 6; if (cut !== 6 || through < 3) return null;
+    const pstart = L.league.playoff_week_start || 15;
+    if (through >= pstart) return playoffOdds(table, through, seed);
     const scores = {}; L.teams.forEach(t => scores[t.roster_id] = []);
     for (let i = 1; i <= through; i++) { const d = await loadWeek(i); (d && d.matchups || []).forEach(m => scores[m.roster_id] && scores[m.roster_id].push(m.points || 0)); }
     const stat = {}; for (const [rid, s] of Object.entries(scores)) { const mu = s.reduce((a, b) => a + b, 0) / Math.max(1, s.length); const sd = Math.sqrt(s.reduce((a, b) => a + (b - mu) ** 2, 0) / Math.max(1, s.length - 1)); stat[rid] = { mu, sd: Math.max(12, sd || 20) }; }
@@ -612,6 +632,30 @@ footer { color: var(--dim); font-size: 12.5px; padding-block: 0 40px; display: f
     return out;
   }
 
+  async function playoffOdds(table, through, seed) {
+    const pstart = L.league.playoff_week_start || 15;
+    const scores = {}; L.teams.forEach(t => scores[t.roster_id] = []);
+    for (let i = 1; i <= through; i++) { const d = await loadWeek(i); (d && d.matchups || []).forEach(m => scores[m.roster_id] && scores[m.roster_id].push(m.points || 0)); }
+    const stat = {}; for (const [rid, s] of Object.entries(scores)) { const mu = s.reduce((a, b) => a + b, 0) / Math.max(1, s.length); const sd = Math.sqrt(s.reduce((a, b) => a + (b - mu) ** 2, 0) / Math.max(1, s.length - 1)); stat[rid] = { mu, sd: Math.max(12, sd || 20) }; }
+    let st = (seed * 2654435761) >>> 0 || 1; const rand = () => { st = (st + 0x6D2B79F5) >>> 0; let t = st; t = Math.imul(t ^ (t >>> 15), t | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
+    const norm = () => { let u = 0, v = 0; while (!u) u = rand(); while (!v) v = rand(); return Math.sqrt(-2 * Math.log(u)) * Math.cos(2 * Math.PI * v); };
+    const sim = rid => Math.max(30, stat[rid].mu + stat[rid].sd * norm());
+    const seeds = table.slice(0, 6).map(r => r.rid);
+    const actual = {};
+    for (let wk = pstart; wk <= through; wk++) { const d = await loadWeek(wk); actual[wk] = {}; (d && d.matchups || []).forEach(m => actual[wk][m.roster_id] = m.points || 0); }
+    const out = {}; L.teams.forEach(t => out[t.roster_id] = { po: 0, bye: 0, title: 0 });
+    seeds.forEach((rid, i) => { out[rid].po = 1; if (i < 2) out[rid].bye = 1; });
+    const N = 5000;
+    for (let n = 0; n < N; n++) {
+      const game = (a, b, wk) => { const A = actual[wk]; const sa = A ? A[a] : sim(a), sb = A ? A[b] : sim(b); return sa >= sb ? a : b; };
+      const w36 = game(seeds[2], seeds[5], pstart), w45 = game(seeds[3], seeds[4], pstart);
+      const low = seeds.indexOf(w36) > seeds.indexOf(w45) ? w36 : w45, high = low === w36 ? w45 : w36;
+      const f1 = game(seeds[0], low, pstart + 1), f2 = game(seeds[1], high, pstart + 1);
+      out[game(f1, f2, pstart + 2)].title++;
+    }
+    for (const o of Object.values(out)) o.title /= N;
+    return out;
+  }
 
   // ---------- season story: interactive charts ----------
   const HL = ["#00b39b", "#c99320", "#4f8fe6", "#f0507e"]; // validated on the dark card surface
@@ -852,7 +896,15 @@ footer { color: var(--dim); font-size: 12.5px; padding-block: 0 40px; display: f
     const d = await loadWeek(w);
     const final = iss.status === "final";
     const through = final ? w : w - 1;
-    const games = d ? pairs(d.matchups).map(([a, b]) => [teamWeek(a), teamWeek(b)]) : [];
+    let gamePairs = d ? pairs(d.matchups) : [];
+    // In playoff weeks, show only this round's bracket games.
+    const pstart = L.league.playoff_week_start || 99;
+    if (w >= pstart && gamePairs.length) {
+      const inRound = new Set();
+      (await bracketGames()).filter(g => g.wk === w).forEach(g => { inRound.add(g.a + "-" + g.b); inRound.add(g.b + "-" + g.a); });
+      if (inRound.size) gamePairs = gamePairs.filter(([a, b]) => inRound.has(a.roster_id + "-" + b.roster_id));
+    }
+    const games = gamePairs.map(([a, b]) => [teamWeek(a), teamWeek(b)]);
     const byTeams = {}; games.forEach(g => { byTeams[g[0].rid] = g; byTeams[g[1].rid] = g; });
     const prevTable = await standingsThrough(w - 1);
     const recBefore = {}; prevTable.forEach(r => recBefore[r.rid] = r);
@@ -1024,7 +1076,7 @@ footer { color: var(--dim); font-size: 12.5px; padding-block: 0 40px; display: f
         r.append(tm, bar, el("span", "n", pct(o.po)), el("span", "n", pct(o.bye)), el("span", "n t", pct(o.title))); box.append(r);
       });
       const h3 = el("h3", "", "Title odds"); h3.style.cssText = "font-family:var(--display);font-size:20px;margin:10px 0 0";
-      race.append(h3, box, el("div", "legend", `Model: 5,000 simulations of the rest of the regular season and the bracket, using each team's scoring average and week-to-week spread through Week ${through}.`));
+      race.append(h3, box, el("div", "legend", through >= (L.league.playoff_week_start || 15) ? `Model: 5,000 simulations of the rest of the bracket, using each team's scoring average and week-to-week spread through Week ${through}. Playoff games already played count as played.` : `Model: 5,000 simulations of the rest of the regular season and the bracket, using each team's scoring average and week-to-week spread through Week ${through}.`));
     }
     root.append(race);
 

@@ -17,7 +17,8 @@ cur = state["week"] if state["season"] == league["season"] else 18
 pstart = league["settings"].get("playoff_week_start", 15)
 last_sched = pstart - 1
 weeks = {}
-for w in range(1, last_sched + 1):
+last_fetch = max(last_sched, min(cur, pstart + 2))  # playoff weeks too, once they start
+for w in range(1, last_fetch + 1):
     m = get(f"/league/{LID}/matchups/{w}")
     tx = get(f"/league/{LID}/transactions/{w}") if w <= cur else []
     weeks[w] = (m, tx)
@@ -81,7 +82,8 @@ league_doc = {"generated": now.strftime("%Y-%m-%dT%H:%M:%SZ"),
                       "slots": [x for x in league.get("roster_positions", []) if x not in ("BN", "IR", "TAXI")],
                       "draft_rounds": rounds, "faab": league["settings"].get("waiver_budget", 100)},
            "nfl_week": cur, "weeks_available": [w for w in weeks if w <= cur], "last_sched": last_sched,
-           "teams": teams, "players": players, "picks": picks, "pick_seasons": seasons, "history": history}
+           "teams": teams, "players": players, "picks": picks, "pick_seasons": seasons, "history": history,
+           "bracket": get(f"/league/{LID}/winners_bracket") or []}
 # Keep the old timestamp when nothing else changed, so scheduled refreshes don't create empty commits.
 try:
     old = json.load(open(f"{out}/league.json"))
