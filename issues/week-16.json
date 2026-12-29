@@ -1,0 +1,262 @@
+{
+ "week": 16,
+ "season": "2026",
+ "status": "final",
+ "edition": "Final · Playoffs, semifinals",
+ "headline": "The Three-Peat Dies in the Semifinals",
+ "dek": "Kwoda beat Cmarsh02 by 19.9 and Kayekid beat Pickles by 7.98. The league will crown its first new champion in Week 17.",
+ "storyline": {
+  "title": "The end of the Cmarsh02 era",
+  "figures": [
+   {
+    "value": "109.04",
+    "label": "Cmarsh02's semifinal score, its lowest of the season"
+   },
+   {
+    "value": "3-0",
+    "label": "Kayekid's record against Pickles this season, after a 154.68 to 146.7 semifinal"
+   },
+   {
+    "value": "2-0",
+    "label": "Kwoda's record against Cmarsh02 this season"
+   }
+  ],
+  "body": [
+   "For the first time in three seasons, Cmarsh02 will not win the title. Kwoda beat them 128.94 to 109.04, and the two-time champion posted its lowest score of the year in the game that mattered most. Jacory Croskey-Merritt (21.2), Rashee Rice (19.6) and Tyler Allgeier (15.5) sat on the bench while Josh Jacobs (5.6), Javonte Williams (5.9) and DK Metcalf (8.7) started. Cmarsh02's best possible lineup would have scored 146.04.",
+   "Kayekid beat Pickles 154.68 to 146.7, their second-best score of the season and a third straight above 145. Garrett Wilson scored 25.6, Isaiah Likely 22.6 and D'Andre Swift 22.0. George Pickens' 31.3 was the best score by any starter this week, and Pickles still lost to Kayekid for the third time this year.",
+   "That leaves a final with no history in it. Kwoda, the regular-season champion at 12-2, plays Kayekid, the third seed. Kwoda won their Week 10 meeting 144.72 to 138.9. Neither has won a title, and neither has played in a final. Cmarsh02 and bowhello33's Pickles, the only two teams to do either, play for third."
+  ]
+ },
+ "saga": {
+  "label": "The season so far",
+  "title": "Year Three: The champion falls, and two teams are left",
+  "dek": "Six chapters on how Kwoda took the league, how Kayekid caught fire, how Lisan Al-Caleb fell, and how a two-time champion's run ended one game short of the final. Pick a chapter and the charts follow the teams in it.",
+  "chapters": [
+   {
+    "label": "Prologue · The first two years",
+    "title": "One champion, one runner-up, twice",
+    "teams": [
+     11,
+     5
+    ],
+    "body": [
+     "Year three began with a pattern. Cmarsh02 won the 2024 title and won it again in 2025 after a 13-1 regular season. Both times bowhello33 finished second, as Wurster loves gingers in 2024 and as Pickles in 2025. Two seasons, the same top two, and ten teams chasing them.",
+     "Nobody stood still over the summer. Twenty-eight trades went through between the offseason and the end of Week 1, more than in any week of the regular season, the deadline included. Sixteen weeks later, both of those names are out of the title race."
+    ]
+   },
+   {
+    "label": "Chapter I · Weeks 1 to 4",
+    "weeks": [
+     1,
+     4
+    ],
+    "teams": [
+     9,
+     11,
+     10
+    ],
+    "title": "Kwoda arrives, and the champion looks like itself",
+    "stat": {
+     "value": "147.7",
+     "label": "Kwoda's points per game over the first four weeks. They opened 4-0 and led the standings after every week of the season."
+    },
+    "body": [
+     "Kwoda went 4-0 and never gave up first place, leading the standings after all 14 weeks of the regular season. At the time, it wasn't obvious they were the best team. Cmarsh02 went 3-1 and averaged 144.5, with 152.98 in Week 2 and 153.5 in Week 4.",
+     "Kayekid opened 3-0, starting with a 150.9 to 128.96 win over Pickles in Week 1. Pickles started 2-2 despite 173.84 in Week 3, the best score of the first month, losing to Kayekid and then to Grimm Reapers. The team now called Grimms waiver drops started 0-3 and sat last after Week 1. Nick Kerr opened 2-0. After a month, nothing about the race looked settled. Of the four teams still standing today, Pickles was the only one without a winning record."
+    ]
+   },
+   {
+    "label": "Chapter II · Weeks 5 to 8",
+    "weeks": [
+     5,
+     8
+    ],
+    "teams": [
+     9,
+     5,
+     3,
+     12
+    ],
+    "title": "The gap opens",
+    "stat": {
+     "value": "208.36",
+     "label": "Kwoda's Week 8 total, the highest score of the season. The three highest scores of the year all belong to Kwoda."
+    },
+    "body": [
+     "Kwoda averaged 165.6 over the second month, with 191.16 in Week 5 and 208.36 in Week 8. Their one loss was to Pickles, 114.76 to 111.5 in Week 6. That win was part of a seven-game Pickles streak, from Week 5 through Week 11, that turned a 2-2 start into the second-best record in the league.",
+     "Lisan Al-Caleb won six straight from Week 4 to Week 9 and climbed to third. Cmarsh02 went 2-2, and one of those wins came against Grimm Reapers in Week 7: 115.0 to 115.0 on the field, and 117.0 to 115.5 after the week's scoring adjustment. Without that win, the champion would have finished 6-8 and missed the playoffs. Nick Kerr went the other way, averaging 77.2 over these four weeks after the 2-0 start."
+    ]
+   },
+   {
+    "label": "Chapter III · Weeks 9 to 12",
+    "weeks": [
+     9,
+     12
+    ],
+    "teams": [
+     3,
+     10,
+     11,
+     6
+    ],
+    "title": "A collapse, a streak broken, and a deadline frenzy",
+    "stat": {
+     "value": "43.94",
+     "label": "Lisan Al-Caleb's Week 11 score, the lowest of the season, from a team that was 7-3 at kickoff."
+    },
+    "body": [
+     "Kwoda beat Cmarsh02 185.06 to 127.58 in Week 9. Then Lisan Al-Caleb fell off a cliff: 7-2 after Week 9, they never won another regular-season game, and bottomed out at 43.94 in Week 11. In Week 12, Kayekid beat Pickles 145.74 to 117.02, with 44.0 from Chuba Hubbard on Monday night, to end the seven-game streak. That made Kayekid 2-0 against Pickles this year.",
+     "Then the market opened: 18 trades in Week 12, 14 of them on deadline night. Kwoda added Dak Prescott. JmJms made eight trades, including sending DeVonta Smith to Kayekid for rookie Carnell Tate. Cmarsh02 made none and sat at 6-6, second in the league in points and first in points allowed."
+    ]
+   },
+   {
+    "label": "Chapter IV · Weeks 13 and 14",
+    "weeks": [
+     13,
+     14
+    ],
+    "teams": [
+     11,
+     6,
+     3,
+     8
+    ],
+    "title": "Four teams at 7-7, and points decide it",
+    "stat": {
+     "value": "12.08",
+     "label": "Points scored that separated Lisan Al-Caleb, the sixth seed, from Grimms waiver drops after both finished 7-7."
+    },
+    "body": [
+     "In Week 13, four of six games were decided by under six points. Grimm Reapers handed Kwoda its second loss, 114.56 to 111.42, and Grimms waiver drops beat Cmarsh02 for the champion's third straight loss. Carnell Tate scored 30.7 against the team that traded him, which kept JmJms alive.",
+     "Week 14 left four teams at 7-7 for three spots. Cmarsh02 beat Nick Kerr by 2.98 and got in on points with 1,870.72. JmJms won a third straight. Lisan Al-Caleb lost a fifth straight and still got in, 12.08 points ahead of Grimms waiver drops. Pickles scored 177.74, the season's best by anyone but Kwoda, to take the second bye. Kwoda finished 12-2 with 2,116.92 points, 236.44 more than anyone else, and was the only team to finish the regular season with two losses or fewer."
+    ]
+   },
+   {
+    "label": "Chapter V · Weeks 15 and 16",
+    "weeks": [
+     15,
+     16
+    ],
+    "teams": [
+     9,
+     10,
+     11,
+     5
+    ],
+    "title": "The champion falls, and a new one is guaranteed",
+    "stat": {
+     "value": "109.04",
+     "label": "Cmarsh02's semifinal score, its lowest of the season. Their best possible lineup would have scored 146.04."
+    },
+    "body": [
+     "Round 1 went to the higher seeds. Cmarsh02 beat JmJms 135.16 to 111.16 behind Christian McCaffrey (28.2), Khalil Shakir (25.0) and Blake Corum (23.4), avenging a Week 12 loss. Kayekid beat Lisan Al-Caleb 150.1 to 136.24. On their byes, Kwoda scored 160.04 and Pickles 134.38, in a week that didn't count.",
+     "The semifinals ended the run. Kwoda beat Cmarsh02 128.94 to 109.04, with Jahmyr Gibbs scoring 24.4 and Dak Prescott, the deadline addition, 21.88. Cmarsh02 posted its lowest score of the year and left Jacory Croskey-Merritt (21.2), Rashee Rice (19.6) and Tyler Allgeier (15.5) on the bench. Kwoda is 2-0 against the champion this season.",
+     "Kayekid beat Pickles 154.68 to 146.7, its third straight score above 145, with Garrett Wilson (25.6), Isaiah Likely (22.6) and D'Andre Swift (22.0). George Pickens scored 31.3, the best by any starter all week, and it wasn't enough. Kayekid finished 3-0 against Pickles. In the fifth-place game, JmJms beat Lisan Al-Caleb 116.44 to 115.5, Lisan's seventh straight loss since a 7-2 start."
+    ]
+   }
+  ],
+  "next": "One game decides the title. Kwoda, 12-2 in the regular season and the league's highest scorer at 150.37 points a week, plays Kayekid, the third seed and the hottest team left. Kwoda won their only meeting, 144.72 to 138.9 in Week 10. Neither team has won a title. Cmarsh02 won the first two, and bowhello33 finished second both times. Those two now meet for third place. A new name goes on the trophy in Week 17."
+ },
+ "lede": "",
+ "games": [
+  {
+   "teams": [
+    9,
+    11
+   ],
+   "title": "Kwoda ends the three-peat",
+   "body": "Jahmyr Gibbs scored 24.4, Dak Prescott 21.88 and Brock Bowers 19.0 as Kwoda won 128.94 to 109.04. It was Kwoda's fifth-lowest score of the season and still enough by 19.9. Tee Higgins (7.3) and Jonah Coleman (8.2) were the weak spots. Khalil Shakir scored 23.3 for Cmarsh02, but Christian McCaffrey managed 9.7, and three starters scored under 9 while 56.3 points from Jacory Croskey-Merritt, Rashee Rice and Tyler Allgeier sat on the bench."
+  },
+  {
+   "teams": [
+    10,
+    5
+   ],
+   "title": "Kayekid goes 3-0 against Pickles",
+   "body": "Garrett Wilson scored 25.6, Isaiah Likely 22.6 and D'Andre Swift 22.0 as Kayekid won 154.68 to 146.7. Every Kayekid starter scored at least 9.4. George Pickens (31.3) and Pat Bryant (27.1) kept Pickles close, but Khalil Herbert, added this week, scored 3.2 and George Kittle 4.7. Pickles' 146.7 would have beaten every other team this week."
+  },
+  {
+   "teams": [
+    6,
+    3
+   ],
+   "title": "JmJms takes fifth by 0.94",
+   "body": "JmJms won 116.44 to 115.5 behind Emeka Egbuka (22.9) and Tetairoa McMillan (21.7), with Samaje Perine's 31.6 on the bench. Jaxon Smith-Njigba scored 27.2 for Lisan Al-Caleb, but Caleb Williams scored 7.4, and David Njoku, added this week, scored 4.1 in the tight end spot while Brevyn Spann-Ford scored 21.3 on the bench. Lisan's season ends with seven straight losses after a 7-2 start."
+  }
+ ],
+ "power_poll": [
+  {
+   "team": 9,
+   "note": "Beat the champion for a second time this season. 150.37 points a week and one win from the title."
+  },
+  {
+   "team": 10,
+   "note": "154.68, a third straight score above 145, and a 3-0 season against Pickles. Lost to Kwoda by 5.82 in Week 10."
+  },
+  {
+   "team": 5,
+   "note": "146.7 would have beaten anyone else this week. It didn't beat Kayekid, again."
+  },
+  {
+   "team": 11,
+   "note": "Their lowest score of the year in the semifinal, with 56.3 points on the bench. The three-peat is over."
+  },
+  {
+   "team": 6,
+   "note": "Finished fifth after a 4-7 start, winning a 0.94-point game with 31.6 on the bench."
+  },
+  {
+   "team": 3,
+   "note": "Seven straight losses since a 7-2 start. Their best lineup would have scored 145.94."
+  },
+  {
+   "team": 12,
+   "note": "117.24, the fourth-best score of the week, with Josh Allen at 26.14."
+  },
+  {
+   "team": 8,
+   "note": "Joe Burrow scored 21.48 in an 86.78 win over Marv."
+  },
+  {
+   "team": 1,
+   "note": "Ashton Jeanty scored 25.7 in an 86.34 to 83.42 win."
+  },
+  {
+   "team": 7,
+   "note": "110.04 in a loss to Nick Kerr, with Spencer Rattler's 24.52 on the bench."
+  },
+  {
+   "team": 2,
+   "note": "83.42 in a 2.92-point loss. Caleb Douglas scored 26.0."
+  },
+  {
+   "team": 4,
+   "note": "41.04, the lowest score of the season, with three starters at zero."
+  }
+ ],
+ "overreaction": {
+  "take": "The Cmarsh02 dynasty is over.",
+  "verdict": "Mostly an overreaction",
+  "body": "The run is over. The team isn't. Cmarsh02 finished the regular season third in points with 1,870.72, and scored 135.16 in round 1. The semifinal loss came with 109.04 in the lineup and 146.04 available, which would have beaten Kwoda's 128.94. Kwoda beat them twice this year, and that is the real gap. A team that lost on lineup choices is not a team that has run out of talent."
+ },
+ "wire": "Eighteen moves, two of them waiver claims and none of them trades. Kwoda added Joe Mixon before the final. Lisan Al-Caleb added David Njoku and started him, and he scored 4.1.",
+ "race": "Two teams are left. Kwoda (1) plays Kayekid (3) for the title in Week 17. Cmarsh02 (4) and Pickles (2) play for third. JmJms finished fifth and Lisan Al-Caleb sixth.",
+ "lookahead": [
+  {
+   "teams": [
+    9,
+    10
+   ],
+   "note": "The final: the 12-2 top seed against the hottest team left. Kwoda won their Week 10 meeting 144.72 to 138.9."
+  },
+  {
+   "teams": [
+    11,
+    5
+   ],
+   "note": "Third place: the last two title-game teams. Pickles won the Week 11 meeting 137.08 to 128.36."
+  }
+ ],
+ "closer": "One game left. A new name goes on the trophy.",
+ "text": "🏈 ZBT PLAYOFFS, SEMIFINALS 🏈\nThe three-peat is dead. Kwoda vs Kayekid for the title, and the league will crown a first-time champion.\n\n📊 SEMIFINALS\n• Kwoda (1) 128.94 def. Cmarsh (4) 109.04. Gibbs 24.4, Dak 21.88, Bowers 19.0. Cmarsh's lowest score of the year, with Croskey-Merritt 21.2, Rice 19.6 and Allgeier 15.5 on the bench. Their best lineup would have scored 146.04\n• Kayekid (3) 154.68 def. Pickles (2) 146.7. Garrett Wilson 25.6, Isaiah Likely 22.6, Swift 22.0. Pickens 31.3 and Pat Bryant 27.1 weren't enough. Kayekid is 3-0 vs Pickles this year\n\n🏅 5TH PLACE\n• JmJms 116.44 def. Lisan 115.5. Decided by 0.94. Lisan sat Spann-Ford (21.3) and started Njoku (4.1). That's 7 straight losses for Lisan. Perine scored 31.6 on JmJms' bench\n\n🔥 TOP 3 (all starters): Pickens 31.3 | JSN 27.2 | Pat Bryant 27.1\n\n🏆 THE FINAL (WEEK 17)\n• Kwoda (1) vs Kayekid (3). Kwoda won the Week 10 meeting 144.72 to 138.9\n• Kwoda: 13-2, 150.37 points a week. Kayekid: 3 straight games over 145\n• 3rd place: Cmarsh vs Pickles, the last two title game teams. Pickles won the Week 11 meeting 137.08 to 128.36\n\n🥉 THE REST\nNick Kerr 117.24 def. Grimm 110.04 (Josh Allen 26.14). Grimms waiver drops 86.78 def. Marv 41.04, the lowest score of the season. Ho Slapper 86.34 def. Skatteboo 83.42 (Jeanty 25.7)\n\nOne game left. A new name goes on the trophy. 🫡"
+}

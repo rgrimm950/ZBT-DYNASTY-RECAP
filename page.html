@@ -600,7 +600,10 @@ footer { color: var(--dim); font-size: 12.5px; padding-block: 0 40px; display: f
     if (w36 && w45) {
       const low = seeds.indexOf(w36) > seeds.indexOf(w45) ? w36 : w45, high = low === w36 ? w45 : w36;
       const s1 = { wk: pstart + 1, a: seeds[0], b: low }, s2 = { wk: pstart + 1, a: seeds[1], b: high }; out.push(s1, s2);
-      const f1 = await win(s1), f2 = await win(s2); if (f1 && f2) out.push({ wk: pstart + 2, a: f1, b: f2, final: true });
+      // Fifth-place game: the two round 1 losers, in the semifinal week.
+      out.push({ wk: pstart + 1, a: w36 === seeds[2] ? seeds[5] : seeds[2], b: w45 === seeds[3] ? seeds[4] : seeds[3], place: 5 });
+      const f1 = await win(s1), f2 = await win(s2);
+      if (f1 && f2) out.push({ wk: pstart + 2, a: f1, b: f2, final: true }, { wk: pstart + 2, a: f1 === s1.a ? s1.b : s1.a, b: f2 === s2.a ? s2.b : s2.a, place: 3 });
     }
     return out;
   }
